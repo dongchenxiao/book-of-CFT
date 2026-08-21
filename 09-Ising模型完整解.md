@@ -88,9 +88,9 @@ $$Z = |\chi_0|^2 + |\chi_{1/2}|^2 + |\chi_{1/16}|^2 . \tag{9.7}$$
 
 ## 9.6 对偶、边界与纠缠（预告）
 
-- 对偶与边界条件：σ/μ 互换 ↔ 边界条件类型（第 12 章边界 CFT 的 Ising 实例；Affleck-Ludwig [5] 的杂质熵框架）。
-- 纠缠熵：Ising 临界点的纠缠熵 $S_A = \frac{c}{3}\ln(\ell/a) = \frac{1}{6}\ln(\ell/a)$（第 13 章，Calabrese-Cardy [6] 的核心结果）。
-- **现代视角**：2D Ising 是 bootstrap 的"教科书验证案例"——数值 bootstrap（Rychkov-Vichi 2009 [7]；Simmons-Duffin [8, §10.5–10.7]）只用全局共形对称 + 幺正性就把 $\Delta_\epsilon \leq 1.0000005$ 逼近到 5×10⁻⁷ 精度，完全复现精确解（第 14 章）。
+- 对偶与边界条件：σ/μ 互换 ↔ 边界条件类型（第 16 章边界 CFT 的 Ising 实例；Affleck-Ludwig [5] 的杂质熵框架）。
+- 纠缠熵：Ising 临界点的纠缠熵 $S_A = \frac{c}{3}\ln(\ell/a) = \frac{1}{6}\ln(\ell/a)$（第 17 章，Calabrese-Cardy [6] 的核心结果）。
+- **现代视角**：2D Ising 是 bootstrap 的"教科书验证案例"——数值 bootstrap（Rychkov-Vichi 2009 [7]；Simmons-Duffin [8, §10.5–10.7]）只用全局共形对称 + 幺正性就把 $\Delta_\epsilon \leq 1.0000005$ 逼近到 5×10⁻⁷ 精度，完全复现精确解（第 18 章）。
 
 ## 9.7 小 结
 
