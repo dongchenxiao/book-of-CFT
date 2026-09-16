@@ -8,7 +8,9 @@
 
 正方格点 Ising：$Z = \sum_{\{\sigma\}} e^{K\sum_{\langle ij\rangle}\sigma_i\sigma_j}$。**Kramers-Wannier 对偶** [1, §12.1]：
 
-$$Z(K) \propto Z(K^*) , \qquad \sinh 2K^* = \frac{1}{\sinh 2K} . \tag{9.1}$$
+$$
+Z(K) \propto Z(K^*) , \qquad \sinh 2K^* = \frac{1}{\sinh 2K} . \tag{9.1}
+$$
 
 自对偶点 $K_c$：$\sinh 2K_c = 1$ ⟹ $K_c = \frac12\ln(1+\sqrt2)$，即 $T_c = 2\epsilon/\ln(1+\sqrt2)$ [2, §1 开篇；1, §12.1]。
 
@@ -26,15 +28,19 @@ $$Z(K) \propto Z(K^*) , \qquad \sinh 2K^* = \frac{1}{\sinh 2K} . \tag{9.1}$$
 
 横场 Ising 链（量子链，量子临界）[1, §12.2]：
 
-$$H = -J\sum_i \sigma^z_i\sigma^z_{i+1} - h\sum_i \sigma^x_i . \tag{9.2}$$
+$$
+H = -J\sum_i \sigma^z_i\sigma^z_{i+1} - h\sum_i \sigma^x_i . \tag{9.2}
+$$
 
-Jordan-Wigner 费米化后为二次型，对角化给出色散 $\epsilon_k = \sqrt{(J-h)^2 + 4Jh\sin^2 k}$，临界点 $J = h$ 处无能隙。连续极限 = 自由 Majorana CFT（c = 1/2）[1, §12.2]。
+Jordan-Wigner 费米化后为二次型，对角化给出色散 $\epsilon_k = 2\sqrt{(J-h)^2 + 4Jh\sin^2(k/2)}$，临界点 $J = h$ 处 $\epsilon_k = 4J|\sin(k/2)|$——无能隙。连续极限 = 自由 Majorana CFT（c = 1/2）[1, §12.2]。
 
 ### 9.2.2 连续极限
 
 长波长极限给出两个 Majorana 分量（左右手）：作用量 [1, §12.2；2, §6]
 
-$$S = \frac{1}{2\pi}\int d^2x\ \psi\,\bar\partial\psi + \bar\psi\,\partial\bar\psi , \qquad \psi(z),\ \bar\psi(\bar z) , \tag{9.3}$$
+$$
+S = \frac{1}{2\pi}\int d^2x\ \psi\,\bar\partial\psi + \bar\psi\,\partial\bar\psi , \qquad \psi(z),\ \bar\psi(\bar z) , \tag{9.3}
+$$
 
 权重 h = 1/2、$\bar h$ = 1/2，中心荷 c = 1/2 [4, (4.34)–(4.47)]。**Ising 的临界理论 = 自由 Majorana CFT**——这是"统计模型 ⟹ CFT"的标准范例 [1, §12.2]。
 
@@ -46,7 +52,9 @@ Majorana 费米子 ⟺ 紧致玻色子（半径 $R = 1/\sqrt2$，$c = 1$ 的特�
 
 对应 [1, §12.3.1]：
 
-$$\psi \sim :e^{i\sqrt2 X}: , \qquad \bar\psi \sim :e^{-i\sqrt2 X}: , \qquad \epsilon \sim :\cos\sqrt2 X: , \tag{9.4}$$
+$$
+\psi \sim :e^{i\sqrt2 X}: , \qquad \bar\psi \sim :e^{-i\sqrt2 X}: , \qquad \epsilon \sim :\cos\sqrt2 X: , \tag{9.4}
+$$
 
 自旋场 σ、失序场 μ 是**扭曲场（twist field）**：非微扰对象，权重 h = 1/16，由 X 的平方根分支描述 [1, §12.3；2, §6.2]。
 
@@ -60,7 +68,9 @@ $\langle\sigma(z_1)\sigma(z_2)\rangle = |z_{12}|^{-1/4}$（(7.4) 已列）。多
 
 Ising 的环面配分函数 = 费米子路径积分对四种自旋结构的加权和 [2, §7.3–7.5；1, §12.4.1]：
 
-$$Z_{\text{Ising}} = \frac12\left(|Z_{++}| + |Z_{+-}| + |Z_{-+}| + |Z_{--}|\right) , \tag{9.5}$$
+$$
+Z_{\text{Ising}} = \frac12\left(|Z_{++}| + |Z_{+-}| + |Z_{-+}| + |Z_{--}|\right) , \tag{9.5}
+$$
 
 其中 ±± 标出自旋结构（NS/NS、NS/R、R/NS、R/R），每个 $Z_{\text{ss'}}$ 是环面上的费米子行列式 [2, §7.3]。
 
@@ -68,11 +78,17 @@ $$Z_{\text{Ising}} = \frac12\left(|Z_{++}| + |Z_{+-}| + |Z_{-+}| + |Z_{--}|\righ
 
 用 Virasoro 特征标（(6.9) 对 m=3）[2, §7.4；1, §12.4.1]：
 
-$$\chi_0 = \frac{\theta_3 + \theta_4}{2\eta} , \quad \chi_{1/2} = \frac{\theta_3 - \theta_4}{2\eta} , \quad \chi_{1/16} = \frac{\theta_2}{2\eta} , \tag{9.6}$$
+$$
+\chi_0 = \frac12\left(\sqrt{\theta_3/\eta} + \sqrt{\theta_4/\eta}\right), \quad \chi_{1/2} = \frac12\left(\sqrt{\theta_3/\eta} - \sqrt{\theta_4/\eta}\right), \quad \chi_{1/16} = \frac{1}{\sqrt2}\sqrt{\theta_2/\eta}, \tag{9.6}
+$$
+
+（验证：$\chi_{1/16}$ 前导幂 $q^{1/24} = q^{1/16-c/24}$ ✓；由 (9.6) 得 $|\chi_0|^2+|\chi_{1/2}|^2+|\chi_{1/16}|^2 = \frac12\left(|\theta_2|+|\theta_3|+|\theta_4|\right)/|\eta|$，与 (9.5) 的扇区求和一致。）
 
 配分函数（模不变组合）[1, §12.4.1；2, §7.5]：
 
-$$Z = |\chi_0|^2 + |\chi_{1/2}|^2 + |\chi_{1/16}|^2 . \tag{9.7}$$
+$$
+Z = |\chi_0|^2 + |\chi_{1/2}|^2 + |\chi_{1/16}|^2 . \tag{9.7}
+$$
 
 即**对角不变**（diagonal invariant）——模变换下不变的（自然）组合 [4, (5.67)–(5.69)]。这是第 10 章模不变性的第一个实例。
 

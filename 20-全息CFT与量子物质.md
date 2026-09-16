@@ -8,17 +8,25 @@
 
 【对偶】（Maldacena 1997 [5]）强耦合 $d+1$ 维 CFT ⟺ 渐近 AdS$_{d+2}$ 时空中的量子引力。经典表述（GKPW 公式 [6, 7]）[1, Eq. (19)]
 
-$$Z_{\rm QFT}[\{h_i\}] = Z_{\rm Grav.}[\{h_i\}] \simeq e^{iS_{\rm on-shell}[\phi_i \to h_i]} , \tag{20.1}$$
+$$
+Z_{\rm QFT}[\{h_i\}] = Z_{\rm Grav.}[\{h_i\}] \simeq e^{iS_{\rm on-shell}[\phi_i \to h_i]} , \tag{20.1}
+$$
 
 即边界 CFT 的生成泛函 = 体引力以 $h_i$ 为边界条件的作用量。**算子-场对应** [1, §1.6.2]：
 
-$$\text{体场 } \phi_i \quad \longleftrightarrow \quad \text{边界算符 } \mathcal O_i , \tag{20.2}$$
+$$
+\text{体场 } \phi_i \quad \longleftrightarrow \quad \text{边界算符 } \mathcal O_i , \tag{20.2}
+$$
 
-$$\Delta(\Delta - d - 1) = (mL)^2 , \qquad \phi(r\to 0) = \phi_{(0)} r^{d+1-\Delta} + \phi_{(1)} r^{\Delta} , \tag{20.3}$$
+$$
+\Delta(\Delta - d - 1) = (mL)^2 , \qquad \phi(r\to 0) = \phi_{(0)} r^{d+1-\Delta} + \phi_{(1)} r^{\Delta} , \tag{20.3}
+$$
 
 **源 ↔ $\phi_{(0)}$，VEV ↔ $\phi_{(1)}$**（(20.3) 中前导项是源、次导项给 $\langle\mathcal O\rangle$）[1, Eq. (29)(36)]。推迟 Green 函数 [1, Eq. (38)]
 
-$$G_{\mathcal O\mathcal O}^{\rm R}(\omega,k) \propto \frac{\phi_{(1)}}{\phi_{(0)}} . \tag{20.4}$$
+$$
+G_{\mathcal O\mathcal O}^{\rm R}(\omega,k) \propto \frac{\phi_{(1)}}{\phi_{(0)}} . \tag{20.4}
+$$
 
 ### 20.1.2 标准例子
 
@@ -35,11 +43,15 @@ $$G_{\mathcal O\mathcal O}^{\rm R}(\omega,k) \propto \frac{\phi_{(1)}}{\phi_{(0)
 
 【定理】（Ryu-Takayanagi 2006 [8]）边界子区域 A 的纠缠熵 = 体中以 $\partial A$ 为边界的**极值面**面积 [1, Eq. (56)]
 
-$$S_E = \frac{A_\Gamma}{4G_N} , \qquad \Gamma:\ \partial\Gamma = \partial A ,\ \text{Area}(\Gamma) = \text{极值} . \tag{20.5}$$
+$$
+S_E = \frac{A_\Gamma}{4G_N} , \qquad \Gamma:\ \partial\Gamma = \partial A ,\ \text{Area}(\Gamma) = \text{极值} . \tag{20.5}
+$$
 
 对球区域（半径 R）[1, Eq. (59)–(62)]：面积律 $S_E \sim \frac{L^d}{G_N}\left(\frac{R}{\epsilon}\right)^{d-1}$。**对 AdS₃/CFT₂**（$c = 3L/2G_N$，Brown-Henneaux [9]）[1, Eq. (64)(65)]
 
-$$S = \frac{c}{3}\log\frac{R}{\epsilon} , \tag{20.6}$$
+$$
+S = \frac{c}{3}\log\frac{R}{\epsilon} , \tag{20.6}
+$$
 
 ——与第 17 章 CFT 直接计算 (17.11) **完全一致**（$c = 3L/2G_N$）。这是全息原理最有力的非平庸检验之一。时间依赖版本：HRT 公式（Hubeny-Rangamani-Takayanagi 2007 [10]）；量子修正（Faulkner-Lewkowycz-Maldacena 2013 [11]）。Harlow 讲义 [2, §5] 从**量子纠错**角度推导了 RT 公式：子区域对偶 ⟺ 量子 RT ⟺ JLMS 相对熵等式（定理 5.2）。
 
@@ -53,25 +65,35 @@ $$S = \frac{c}{3}\log\frac{R}{\epsilon} , \tag{20.6}$$
 
 边界 Green 函数由体波动方程 + 视界处**infalling 边界条件**决定 [1, Eq. (162)]
 
-$$\phi_{\rm infalling} = (r_+ - r)^{-i\omega/(4\pi T)} = e^{-i\omega(t + \frac{1}{4\pi T}\log(r_+-r))} , \tag{20.7}$$
+$$
+\phi_{\rm infalling} = (r_+ - r)^{-i\omega/(4\pi T)} = e^{-i\omega(t + \frac{1}{4\pi T}\log(r_+-r))} , \tag{20.7}
+$$
 
 对应因果（推迟）Green 函数 [1, Eq. (158)]
 
-$$G^{\rm R}_{\mathcal O_A\mathcal O_B}(\omega,k) = (2\Delta - D_{\rm eff})\,\frac{\delta\phi_{A(1)}}{\delta\phi_{B(0)}} . \tag{20.8}$$
+$$
+G^{\rm R}_{\mathcal O_A\mathcal O_B}(\omega,k) = (2\Delta - D_{\rm eff})\,\frac{\delta\phi_{A(1)}}{\delta\phi_{B(0)}} . \tag{20.8}
+$$
 
 谱权重的一般标度 [1, Eq. (170)]
 
-$$\chi''(\omega) \sim \begin{cases} \omega^{2\Delta/z} & \omega \gg T \\ T^{2\Delta/z} & \omega \ll T \end{cases} . \tag{20.9}$$
+$$
+\chi''(\omega) \sim \begin{cases} \omega^{2\Delta/z} & \omega \gg T \\ T^{2\Delta/z} & \omega \ll T \end{cases} . \tag{20.9}
+$$
 
 ### 20.3.3 dc 电导与 η/s [1, §3.4]
 
 **dc 电导由视界几何给出** [1, Eq. (192)(193)]
 
-$$\sigma = \frac{L^{d-2}}{e^2}\,r_+^{2-d} \sim T^{(d-2)/z} , \tag{20.10}$$
+$$
+\sigma = \frac{L^{d-2}}{e^2}\,r_+^{2-d} \sim T^{(d-2)/z} , \tag{20.10}
+$$
 
 （d=2 时空维数时电导为常数 $\sigma = 1/e^2$——**量子临界电导的普适值** [1, Eq. (206)]）。粘滞系数-熵密度比（KSS 界 [12]）[1, Eq. (194)]
 
-$$\frac{\eta}{s} = \frac{1}{4\pi} . \tag{20.11}$$
+$$
+\frac{\eta}{s} = \frac{1}{4\pi} . \tag{20.11}
+$$
 
 ### 20.3.4 扩散与 Einstein 关系 [1, §3.4.3]
 
@@ -89,15 +111,21 @@ $$\frac{\eta}{s} = \frac{1}{4\pi} . \tag{20.11}$$
 
 **BF 界与不稳定性**（Breitenlohner-Freedman [14]）[1, Eq. (627)]
 
-$$m^2 L_{\rm IR}^2 < -\frac{D_{\rm eff}^2}{4} \quad \Longrightarrow \quad \text{IR 不稳定} . \tag{20.12}$$
+$$
+m^2 L_{\rm IR}^2 < -\frac{D_{\rm eff}^2}{4} \quad \Longrightarrow \quad \text{IR 不稳定} . \tag{20.12}
+$$
 
 带电标量的有效质量被化学势压低 [1, Eq. (629)]
 
-$$m_{\rm eff}^2 = m^2 - q^2|g^{tt}|A_t A_t < m^2 \quad \Longrightarrow \quad \text{超导不稳定性} , \tag{20.13}$$
+$$
+m_{\rm eff}^2 = m^2 - q^2|g^{tt}|A_t A_t < m^2 \quad \Longrightarrow \quad \text{超导不稳定性} , \tag{20.13}
+$$
 
 ⟹ 全息超导相变（Gubser 2008 [15]；Hartnoll-Herzog-Horowitz 2008 [16]）：$T_c \sim \mu$，凝聚相出现 δ-函数电导 + FGT 求和规则 [1, Eq. (640)–(646)]
 
-$$\int_{0^+}^\infty d\omega\,{\rm Re}(\sigma_N - \sigma_s) = \frac{\mathcal D}{2} . \tag{20.14}$$
+$$
+\int_{0^+}^\infty d\omega\,{\rm Re}(\sigma_N - \sigma_s) = \frac{\mathcal D}{2} . \tag{20.14}
+$$
 
 ### 20.4.3 无准粒子金属（strange metal）[1, §1.2、§5]
 
@@ -112,17 +140,23 @@ $$\int_{0^+}^\infty d\omega\,{\rm Re}(\sigma_N - \sigma_s) = \frac{\mathcal D}{2
 
 【定理】（Brown-Henneaux 1986 [9]）渐近 AdS₃ 的微分同胚生成 **Virasoro 代数**，中心荷 [3, Eq. (3.1.5)(3.1.6)]
 
-$$c = \frac{3\ell}{2G} . \tag{20.15}$$
+$$
+c = \frac{3\ell}{2G} . \tag{20.15}
+$$
 
 ### 20.5.2 Cardy 公式与黑洞熵 [3, §3.2]
 
 【定理】（Strominger 1998 [23]）用 Cardy 态密度公式（第 4 章 (4.12)）[3, Eq. (3.2.1)–(3.2.2)]
 
-$$\rho(\Delta) \approx \exp\left\{2\pi\sqrt{\frac{c_{\rm eff}\Delta}{6}}\right\} \rho(\Delta_0) , \qquad c_{\rm eff} = c - 24\Delta_0 , \tag{20.16}$$
+$$
+\rho(\Delta) \approx \exp\left\{2\pi\sqrt{\frac{c_{\rm eff}\Delta}{6}}\right\} \rho(\Delta_0) , \qquad c_{\rm eff} = c - 24\Delta_0 , \tag{20.16}
+$$
 
 对左右扇区求和，BTZ 熵被**精确复现** [3, Eq. (3.2.8)]
 
-$$S = \ln\rho(\Delta^+) + \ln\rho(\Delta^-) = 2\pi\left(\sqrt{\frac{cL^+}{6}} + \sqrt{\frac{cL^-}{6}}\right) = \frac{2\pi r_+}{4G} . \tag{20.17}$$
+$$
+S = \ln\rho(\Delta^+) + \ln\rho(\Delta^-) = 2\pi\left(\sqrt{\frac{cL^+}{6}} + \sqrt{\frac{cL^-}{6}}\right) = \frac{2\pi r_+}{4G} . \tag{20.17}
+$$
 
 **要点**：① 中心荷是经典量（Brown-Henneaux）；② **有效中心荷 $c_{\rm eff} = c - 24\Delta_0$ 在 L₀ 平移下不变**（变形代数 $c \mapsto c + 12k\alpha^2$、$\Delta_0 \mapsto \Delta_0 + \frac{k}{2}\alpha^2$）[3, Eq. (3.3.7)–(3.3.9)]——态密度是物理不变量；③ Chern-Simons → WZW → Liouville 约化链给出 CFT 的微观构造 [3, §4]，Liouville 中心荷 $c = 6k = 3\ell/2G$ 与 (20.15) 一致 [3, Eq. (4.2.8)]。
 

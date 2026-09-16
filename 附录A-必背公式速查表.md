@@ -72,7 +72,7 @@
 | **Ising 融合** | σ×σ = 1+ε，σ×ε = σ，ε×ε = 1 | (8.8) |
 | BPZ 方程（退化场 (2,1)） | $\left(\partial_x^2 + b^2\sum_j[\frac{1}{x-z_j}\partial_{z_j} + \frac{\Delta_j}{(x-z_j)^2}]\right)\langle V_{(2,1)}(x)\prod V_i\rangle = 0$ | (8.3) |
 | 交叉对称性 | $\sum_k C_{12k}C_{k34}\mathcal F_k\bar{\mathcal F}_k = \sum_{k'} C_{23k'}C_{k'14}\mathcal F_{k'}\bar{\mathcal F}_{k'}(1-x)$ | (8.10) |
-| 结构常数（Ising） | $C_{\sigma\sigma\epsilon} = 1/2$，$C_{\epsilon\epsilon\epsilon} = 1$ | §8.4 |
+| 结构常数（Ising） | $C_{\sigma\sigma\epsilon} = 1/2$，$C_{\epsilon\epsilon\mathbf{1}} = 1$ | §8.4 |
 
 ## A.8 Ising 模型（第 9 章）
 

@@ -8,11 +8,15 @@
 
 考虑 $N$ 个手征复费米子 $\psi_i(z)$（$i=1,\ldots,N$），OPE 为 $\psi_i(z)\psi_j^\dagger(w)\sim \delta_{ij}/(z-w)$。构造四个双线性算符 [1, §9.2]：
 
-$$J(z) = \sum_{i=1}^N :\psi_i^\dagger \psi_i:(z), \qquad J^a(z) = \sum_{i,j} :\psi_i^\dagger\, t^a_{ij}\,\psi_j:(z), \tag{12.1}$$
+$$
+J(z) = \sum_{i=1}^N :\psi_i^\dagger \psi_i:(z), \qquad J^a(z) = \sum_{i,j} :\psi_i^\dagger\, t^a_{ij}\,\psi_j:(z), \tag{12.1}
+$$
 
 其中 $t^a$（$a=1,\ldots,N^2-1$）为 $su(N)$ 生成元，归一化 $\mathrm{tr}(t^a t^b)=\frac12\delta^{ab}$。直接计算 OPE 给出 [1, §9.2]：
 
-$$J^a(z)\,J^b(w) \sim \frac{k\,\delta^{ab}/2}{(z-w)^2} + \frac{i f^{abc}\,J^c(w)}{z-w}, \tag{12.2}$$
+$$
+J^a(z)\,J^b(w) \sim \frac{k\,\delta^{ab}/2}{(z-w)^2} + \frac{i f^{abc}\,J^c(w)}{z-w}, \tag{12.2}
+$$
 
 其中 $f^{abc}$ 为 $su(N)$ 结构常数，$k=1$ 即**水平**。$J$ 自身满足 $J(z)J(w)\sim N/(z-w)^2$，给出 $\widehat{u}(1)$ 代数。
 
@@ -28,15 +32,21 @@ $$J^a(z)\,J^b(w) \sim \frac{k\,\delta^{ab}/2}{(z-w)^2} + \frac{i f^{abc}\,J^c(w)
 
 取 $su(2)$ 生成元 $t^a = \sigma^a/2$，$f^{abc}=\epsilon^{abc}$。设流 $J^a(z)$（$a=1,2,3$）的 OPE 形如 [1, §9.1]：
 
-$$J^a(z)\,J^b(w) = \frac{k\,\delta^{ab}/2}{(z-w)^2} + \frac{i\epsilon^{abc}\,J^c(w)}{z-w} + \text{reg}. \tag{12.3}$$
+$$
+J^a(z)\,J^b(w) = \frac{k\,\delta^{ab}/2}{(z-w)^2} + \frac{i\epsilon^{abc}\,J^c(w)}{z-w} + \text{reg}. \tag{12.3}
+$$
 
 【推导】**水平 $k$ 的起源**。将 (12.3) 展开为 Laurent 模 $J^a(z) = \sum_n J_n^a\, z^{-n-1}$，取围道积分：
 
-$$[J_m^a, J_n^b] = i\epsilon^{abc}\,J_{m+n}^c + \frac{k}{2}\,m\,\delta^{ab}\,\delta_{m+n,0}. \tag{12.4}$$
+$$
+[J_m^a, J_n^b] = i\epsilon^{abc}\,J_{m+n}^c + \frac{k}{2}\,m\,\delta^{ab}\,\delta_{m+n,0}. \tag{12.4}
+$$
 
 令 $J^\pm = J^1 \pm iJ^2$，$J^3$ 为 Cartan 子代数，则 (12.4) 变为 [2, §13.2]：
 
-$$[J_m^3, J_n^3] = \frac{k}{2}\,m\,\delta_{m+n,0}, \quad [J_m^3, J_n^\pm] = \pm J_{m+n}^\pm, \quad [J_m^+, J_n^-] = 2J_{m+n}^3 + k\,m\,\delta_{m+n,0}. \tag{12.5}$$
+$$
+[J_m^3, J_n^3] = \frac{k}{2}\,m\,\delta_{m+n,0}, \quad [J_m^3, J_n^\pm] = \pm J_{m+n}^\pm, \quad [J_m^+, J_n^-] = 2J_{m+n}^3 + k\,m\,\delta_{m+n,0}. \tag{12.5}
+$$
 
 这就是 **$\widehat{su}(2)_k$ 仿射代数**。中心项 $km/2$ 不可能被重新定义消除（Jacobi 恒等式要求它正比于 $m\delta_{m+n,0}$），正整数 $k$ 称为**水平**（level）。
 
@@ -46,11 +56,15 @@ $$[J_m^3, J_n^3] = \frac{k}{2}\,m\,\delta_{m+n,0}, \quad [J_m^3, J_n^\pm] = \pm 
 
 对任意单李代数 $g$，仿射代数定义为 [1, §9.1；3, §3.7.2]：
 
-$$[J_m^a, J_n^b] = if^{abc}\,J_{m+n}^c + k\,m\,\kappa^{ab}\,\delta_{m+n,0}, \tag{12.6}$$
+$$
+[J_m^a, J_n^b] = if^{abc}\,J_{m+n}^c + k\,m\,\kappa^{ab}\,\delta_{m+n,0}, \tag{12.6}
+$$
 
 其中 $\kappa^{ab}$ 为 $g$ 的 Killing 型（归一化为长根长度平方 $=2$）。流 OPE：
 
-$$J^a(z)\,J^b(w) = \frac{k\,\kappa^{ab}}{(z-w)^2} + \frac{if^{abc}\,J^c(w)}{z-w} + \text{reg}. \tag{12.7}$$
+$$
+J^a(z)\,J^b(w) = \frac{k\,\kappa^{ab}}{(z-w)^2} + \frac{if^{abc}\,J^c(w)}{z-w} + \text{reg}. \tag{12.7}
+$$
 
 完整推导（含 Killing 型归一化、Dynkin 指标约定）见 [2, Ch13–14]。
 
@@ -58,7 +72,9 @@ $$J^a(z)\,J^b(w) = \frac{k\,\kappa^{ab}}{(z-w)^2} + \frac{if^{abc}\,J^c(w)}{z-w}
 
 $\widehat{su}(2)_k$ 的最高权表示由 $J_0^3$ 本征值 $j$ 标记。幺正性要求 [1, §14.2；3, §3.7.2]：
 
-$$j = 0,\;\frac12,\;1,\;\ldots,\;\frac{k}{2}. \tag{12.8}$$
+$$
+j = 0,\;\frac12,\;1,\;\ldots,\;\frac{k}{2}. \tag{12.8}
+$$
 
 共 $k+1$ 个可积表示。$j>k/2$ 的表示含负范数态（类似 Virasoro 的 Kac 行列式截断——见第 6 章）。
 
@@ -72,23 +88,33 @@ $$j = 0,\;\frac12,\;1,\;\ldots,\;\frac{k}{2}. \tag{12.8}$$
 
 【推导】设 $T(z) = \gamma \sum_a :J^a J^a:(z)$。利用 (12.7) 计算 $T(z)J^b(w)$ 的 OPE。注意 $:J^a J^a:$ 与 $J^b$ 的双收缩正比于 $\sum_{a}\kappa^{ab}f^{abc}$（对称 $\times$ 反对称 $= 0$），故**不存在** $(z-w)^{-3}$ 项，中间式为
 
-$$T(z)\,J^b(w) = \gamma\sum_a\left[\frac{2k\,J^b(w)}{(z-w)^2} + \frac{i f^{abc}\,:\!J^a J^c\!:(w)}{z-w}\right].$$
+$$
+T(z)\,J^b(w) = \gamma\sum_a\left[\frac{2k\,J^b(w)}{(z-w)^2} + \frac{i f^{abc}\,:\!J^a J^c\!:(w)}{z-w}\right].
+$$
 
 双极点来自单收缩 $k\,\kappa^{ab}/(z-w)^2$ 乘以 $:J^a J^a:$ 中两个 $J$ 因子各贡献一次；单极点项用生成元对易关系 $i f^{abc}:\!J^a J^c\!: = \frac{1}{2} i f^{abc}\left[\,:\!J^a J^c\!:\!-\!:\!J^c J^a\!:\,\right] + \cdots$（$f^{abc}$ 对 $a\leftrightarrow c$ 反对称，只有正常序部分的反对称分量有贡献）化为 $\frac{h^\vee J^b}{(z-w)^2} + \frac{\partial J^b}{z-w}$，其中用到关键等式 $\sum_{a,c} f^{abc}f^{acd} = h^\vee\,\kappa^{bd}$（$h^\vee$ 为**对偶 Coxeter 数**；$su(N)$：$h^\vee=N$；$su(2)$：$h^\vee=2$）。合并 $(z-w)^{-2}$ 项系数：
 
-$$2\gamma(k + h^\vee) = 1 \quad\Longrightarrow\quad \gamma = \frac{1}{2(k+h^\vee)}. \tag{12.9}$$
+$$
+2\gamma(k + h^\vee) = 1 \quad\Longrightarrow\quad \gamma = \frac{1}{2(k+h^\vee)}. \tag{12.9}
+$$
 
 ### 12.3.2 Sugawara 应力-能量张量与中心荷
 
-$$\boxed{T(z) = \frac{1}{2(k+h^\vee)}\sum_a :J^a J^a:(z).} \tag{12.10}$$
+$$
+\boxed{T(z) = \frac{1}{2(k+h^\vee)}\sum_a :J^a J^a:(z).} \tag{12.10}
+$$
 
 计算 $T(z)T(w)$ 的 OPE 给出中心荷 [1, §9.1；2, §14.1]：
 
-$$c = \frac{k\,\dim g}{k + h^\vee}. \tag{12.11}$$
+$$
+c = \frac{k\,\dim g}{k + h^\vee}. \tag{12.11}
+$$
 
 **$\widehat{su}(2)_k$**：$\dim g = 3$，$h^\vee = 2$：
 
-$$c = \frac{3k}{k+2}. \tag{12.12}$$
+$$
+c = \frac{3k}{k+2}. \tag{12.12}
+$$
 
 $k=1$：$c = 1$；$k=2$：$c = 3/2$；$k\to\infty$：$c\to 3$（经典极限）。
 
@@ -96,7 +122,9 @@ $k=1$：$c = 1$；$k=2$：$c = 3/2$；$k\to\infty$：$c\to 3$（经典极限）�
 
 $k=1$ 时 $c=1$，可积表示 $j=0, 1/2$ 两个。初级场权重 [2, §14.2]：
 
-$$h_j = \frac{j(j+1)}{k+2} \quad\Longrightarrow\quad h_0 = 0,\quad h_{1/2} = \frac{1/4 \cdot 3/2}{3} = \frac14. \tag{12.13}$$
+$$
+h_j = \frac{j(j+1)}{k+2} \quad\Longrightarrow\quad h_0 = 0,\quad h_{1/2} = \frac{1/4 \cdot 3/2}{3} = \frac14. \tag{12.13}
+$$
 
 这与第 11 章 $R=\sqrt{2}$ 紧致玻色子的自对偶半径处对称性增强为 $\widehat{su}(2)_1$ 完全一致（参见第 11 章紧致化与 T 对偶部分）：在 $R=\sqrt{2}$ 处，顶点算符 $V_{\pm\sqrt{2}}$ 权重 $h=1$，与 $J^\pm$ 一起组成 $\widehat{su}(2)_1$ 三重态。
 
@@ -108,17 +136,23 @@ $$h_j = \frac{j(j+1)}{k+2} \quad\Longrightarrow\quad h_0 = 0,\quad h_{1/2} = \fr
 
 WZW 模型是非线性 $\sigma$ 模型的拓扑推广。场 $g(x)\in G$（紧致单李群），作用量 [1, §15.1；6]：
 
-$$S_{\text{WZW}}[g] = \frac{k}{8\pi}\int_\Sigma d^2x\;\mathrm{tr}(\partial_\mu g^{-1}\partial^\mu g) + k\,\Gamma_{\text{WZ}}[g], \tag{12.14}$$
+$$
+S_{\text{WZW}}[g] = \frac{k}{8\pi}\int_\Sigma d^2x\;\mathrm{tr}(\partial_\mu g^{-1}\partial^\mu g) + k\,\Gamma_{\text{WZ}}[g], \tag{12.14}
+$$
 
 其中 Wess-Zumino 项为（$B$ 为以 $\Sigma$ 为边界的三维流形）：
 
-$$\Gamma_{\text{WZ}}[g] = \frac{1}{12\pi}\int_B d^3y\;\epsilon^{ijk}\,\mathrm{tr}(g^{-1}\partial_i g\;g^{-1}\partial_j g\;g^{-1}\partial_k g). \tag{12.15}$$
+$$
+\Gamma_{\text{WZ}}[g] = \frac{1}{12\pi}\int_B d^3y\;\epsilon^{ijk}\,\mathrm{tr}(g^{-1}\partial_i g\;g^{-1}\partial_j g\;g^{-1}\partial_k g). \tag{12.15}
+$$
 
 ### 12.4.2 水平 $k$ 的量子化
 
 $\Gamma_{\text{WZ}}$ 依赖 $B$ 的选取。若用另一流形 $B'$ 填充 $\Sigma$，则 $B\cup(-B')$ 构成闭三维流形 $S^3$。$\exp(ik\Gamma_{\text{WZ}})$ 的单值性要求 [6]：
 
-$$k\left[\Gamma_{\text{WZ}}^{(B)} - \Gamma_{\text{WZ}}^{(B')}\right] = k \cdot 2\pi n \quad\Longrightarrow\quad k\in\mathbb{Z}. \tag{12.16}$$
+$$
+k\left[\Gamma_{\text{WZ}}^{(B)} - \Gamma_{\text{WZ}}^{(B')}\right] = k \cdot 2\pi n \quad\Longrightarrow\quad k\in\mathbb{Z}. \tag{12.16}
+$$
 
 这本质上是 $\pi_3(G)=\mathbb{Z}$ 的拓扑不变量（瞬子数）。
 
@@ -126,7 +160,9 @@ $$k\left[\Gamma_{\text{WZ}}^{(B)} - \Gamma_{\text{WZ}}^{(B')}\right] = k \cdot 2
 
 运动方程为 $\bar\partial(g^{-1}\partial g) = 0$，解给出全纯流 $J(z) = -k\,\partial g\, g^{-1}$ 与反全纯流 $\bar J(\bar z) = k\,g^{-1}\bar\partial g$ [1, §15.2]。初级场 $\Phi_j(z,\bar z)$（群 $G$ 的表示 $j$ 中的矩阵元）的变换律：
 
-$$J^a(z)\,\Phi_j(w,\bar w) \sim \frac{-t^a_j\,\Phi_j(w,\bar w)}{z-w}, \tag{12.17}$$
+$$
+J^a(z)\,\Phi_j(w,\bar w) \sim \frac{-t^a_j\,\Phi_j(w,\bar w)}{z-w}, \tag{12.17}
+$$
 
 其中 $t^a_j$ 为表示 $j$ 中的生成元矩阵。这确认 $\Phi_j$ 为仿射初级场 [1, §15.2；2, §15.1]。
 
@@ -134,7 +170,9 @@ $$J^a(z)\,\Phi_j(w,\bar w) \sim \frac{-t^a_j\,\Phi_j(w,\bar w)}{z-w}, \tag{12.17
 
 WZW 模型在正整数水平 $k$ 下有有限个可积表示（(12.8)），融合规则闭合，环面配分函数满足模不变性（第 10 章 RCFT 定义）。$\widehat{su}(2)_k$ 的对角模不变配分函数 [2, §15.3]：
 
-$$Z = \sum_{j=0}^{k/2} |\chi_j(q)|^2, \tag{12.18}$$
+$$
+Z = \sum_{j=0}^{k/2} |\chi_j(q)|^2, \tag{12.18}
+$$
 
 其中 $\chi_j$ 为仿射特征标。一般模不变分类见第 10 章及 [2, Ch17]。
 
@@ -144,17 +182,23 @@ $$Z = \sum_{j=0}^{k/2} |\chi_j(q)|^2, \tag{12.18}$$
 
 考虑 WZW 初级场 $\Phi_{j_i}(z_i)$ 的 $n$ 点函数。利用 Sugawara 构造 (12.10)：
 
-$$L_{-1}\Phi_j = \partial\Phi_j = \frac{1}{k+h^\vee}\sum_a J_{-1}^a\,(t^a_j\,\Phi_j). \tag{12.19}$$
+$$
+L_{-1}\Phi_j = \partial\Phi_j = \frac{1}{k+h^\vee}\sum_a J_{-1}^a\,(t^a_j\,\Phi_j). \tag{12.19}
+$$
 
 （这里用到 $J_0^a\,\Phi_j = -t^a_j\,\Phi_j$ 以及 $J_{-1}^a$ 将权重 $h\to h+1$。）
 
 对 $\langle\Phi_{j_1}(z_1)\cdots\Phi_{j_n}(z_n)\rangle$，将 $L_{-1}^{(i)}$ 作用于第 $i$ 个场，用 Ward 恒等式（第 3 章）代入 $J_{-1}^a$ 的作用：
 
-$$\langle J_{-1}^a\,t_i^a\,\Phi_{j_i}(z_i)\prod_{l\neq i}\Phi_{j_l}(z_l)\rangle = \sum_{l\neq i}\frac{t_i^a\otimes t_l^a}{z_i - z_l}\langle\Phi_{j_1}\cdots\Phi_{j_n}\rangle.$$
+$$
+\langle J_{-1}^a\,t_i^a\,\Phi_{j_i}(z_i)\prod_{l\neq i}\Phi_{j_l}(z_l)\rangle = \sum_{l\neq i}\frac{t_i^a\otimes t_l^a}{z_i - z_l}\langle\Phi_{j_1}\cdots\Phi_{j_n}\rangle.
+$$
 
 定义 $\vec F(z_1,\ldots,z_n)$ 为 $n$ 点函数在张量积空间 $V_{j_1}\otimes\cdots\otimes V_{j_n}$ 中的取值，得 **KZ 方程** [4；1, §15.3]：
 
-$$\boxed{(k+h^\vee)\,\frac{\partial}{\partial z_i}\,\vec F = \sum_{l\neq i}\frac{\Omega_{il}}{z_i-z_l}\,\vec F,} \tag{12.20}$$
+$$
+\boxed{(k+h^\vee)\,\frac{\partial}{\partial z_i}\,\vec F = \sum_{l\neq i}\frac{\Omega_{il}}{z_i-z_l}\,\vec F,} \tag{12.20}
+$$
 
 其中 $\Omega_{il} = \sum_a t_i^a \otimes t_l^a$ 为 Casimir 算符在第 $(i,l)$ 因子上的作用。
 
@@ -166,11 +210,15 @@ $$\boxed{(k+h^\vee)\,\frac{\partial}{\partial z_i}\,\vec F = \sum_{l\neq i}\frac
 
 KZ 方程 (12.20) 化为（$k+h^\vee=3$）：
 
-$$3\frac{\partial\vec F}{\partial z_i} = \sum_{l\neq i}\frac{\vec\sigma_i\cdot\vec\sigma_l/4}{z_i-z_l}\,\vec F. \tag{12.21}$$
+$$
+3\frac{\partial\vec F}{\partial z_i} = \sum_{l\neq i}\frac{\vec\sigma_i\cdot\vec\sigma_l/4}{z_i-z_l}\,\vec F. \tag{12.21}
+$$
 
 由于 $k=1$ 时融合规则只允许 $j=0$ 通道，四点函数只有**一个共形块**。利用交叉比 $x = z_{12}z_{34}/(z_{13}z_{24})$，解为 [4；1, §15.3]：
 
-$$F(x) \propto [x(1-x)]^{-1/2} \cdot \left(\text{单态投影}\right). \tag{12.22}$$
+$$
+F(x) \propto [x(1-x)]^{-1/2} \cdot \left(\text{单态投影}\right). \tag{12.22}
+$$
 
 【验证】在总单态通道上，$\sum_{l\neq i}\Omega_{il} = \frac12\left[(\sum_i t_i)^2 - t_i^2 - (\sum_{l\neq i}t_l)^2\right] = \frac12\left[0 - \frac34 - 3\cdot\frac34\right] = -\frac32$，KZ 方程 (12.21) 化为 $\partial F/\partial z_i = -\frac12\sum_{l\neq i}F/(z_i - z_l)$，解为 $F \propto \prod_{i<j} z_{ij}^{-1/2}$，即约化形式 $F(x) \propto [x(1-x)]^{-1/2}$；$x\to 0$ 行为 $x^{\Delta_0 - 2h} = x^{-1/2}$ 对应单态中间态 $\Delta_0 = 0$ ✓。
 
@@ -186,15 +234,21 @@ $N$ 个 Majorana 费米子 $\psi_k$（$k=1,\ldots,N$）自然实现 $\widehat{so
 
 **旋量场**：$S_\alpha$ 由 $\psi_k$ 的 spin field 构造，权重 [1, §9.3]：
 
-$$h_{\text{spinor}} = \frac{N}{16}. \tag{12.23}$$
+$$
+h_{\text{spinor}} = \frac{N}{16}. \tag{12.23}
+$$
 
 （$N=2$：$h=1/8$ 对应 Ising $\sigma$；$N=8$：$h=1/2$ 给出 triality。）
 
 **特征标**：用 Jacobi $\theta$ 函数表达 [2, §15.5]：
 
-$$\chi_{\text{vec}}(q) = \frac12\left[\left(\frac{\theta_3(q)}{\eta(q)}\right)^{N/2} - \left(\frac{\theta_4(q)}{\eta(q)}\right)^{N/2}\right], \tag{12.24}$$
+$$
+\chi_{\text{vec}}(q) = \frac12\left[\left(\frac{\theta_3(q)}{\eta(q)}\right)^{N/2} - \left(\frac{\theta_4(q)}{\eta(q)}\right)^{N/2}\right], \tag{12.24}
+$$
 
-$$\chi_{\text{spin}}(q) = \frac12\left(\frac{\theta_2(q)}{\eta(q)}\right)^{N/2}. \tag{12.25}$$
+$$
+\chi_{\text{spin}}(q) = \frac12\left(\frac{\theta_2(q)}{\eta(q)}\right)^{N/2}. \tag{12.25}
+$$
 
 这些特征标在环面模不变配分函数中起核心作用（对照第 10 章）。
 
@@ -211,7 +265,9 @@ $E_8$ 的根格是自对偶偶格 $\implies$ $\hat{e}_8{}_1$ 可用 8 个自由�
 
 $\widehat{su}(2)_k$ 的 **Wakimoto 表示**用一组 $\beta\gamma$ ghost 系统（权重 1, 0）加一个自由玻色子 $\phi$ 实现 [2, §15.7]：
 
-$$J^+(z) = \beta(z), \quad J^3(z) = :\beta\gamma:(z) + \sqrt{\frac{k+2}{2}}\,i\partial\phi(z), \quad J^-(z) = :\beta\gamma^2:(z) + k\,\partial\gamma(z) + \sqrt{2(k+2)}\,i\gamma\partial\phi(z). \tag{12.26}$$
+$$
+J^+(z) = \beta(z), \quad J^3(z) = :\beta\gamma:(z) + \sqrt{\frac{k+2}{2}}\,i\partial\phi(z), \quad J^-(z) = :\beta\gamma^2:(z) + k\,\partial\gamma(z) + \sqrt{2(k+2)}\,i\gamma\partial\phi(z). \tag{12.26}
+$$
 
 此表示将 KZ 方程转化为**自由场积分**（类似第 15 章 Coulomb gas），是计算 WZW 关联函数的有力工具。完整推导见 [2, §15.7]。
 
@@ -221,7 +277,9 @@ $$J^+(z) = \beta(z), \quad J^3(z) = :\beta\gamma:(z) + \sqrt{\frac{k+2}{2}}\,i\p
 
 **Heisenberg 反铁磁链** $H = J\sum_i \vec S_i\cdot\vec S_{i+1}$（$J>0$，$S=1/2$）：低能有效理论为 $\widehat{su}(2)_1$ WZW 模型（$c=1$）[1, §15.4；5]。自旋算符的低能展开：
 
-$$S_i^a \sim (-1)^i\, \Phi^a_{\text{staggered}} + J^a_{\text{smooth}}, \tag{12.27}$$
+$$
+S_i^a \sim (-1)^i\, \Phi^a_{\text{staggered}} + J^a_{\text{smooth}}, \tag{12.27}
+$$
 
 其中交错部分 $\Phi^a$ 为 WZW 初级场（$j=1/2$，权重 $h=\bar h = 1/4$，$\Delta = 1/2$），平滑部分为流 $J^a$。
 
@@ -231,7 +289,9 @@ $$S_i^a \sim (-1)^i\, \Phi^a_{\text{staggered}} + J^a_{\text{smooth}}, \tag{12.2
 
 多通道 Kondo 模型 $H = H_{\text{free}} + \lambda\,\vec S_{\text{imp}}\cdot\vec J(0)$ 中，传导电子的自旋流 $\vec J$ 满足 $\widehat{su}(2)_k$（$k$ 为通道数）。Kondo 相互作用可写为**流-自旋耦合** [5]：
 
-$$H_{\text{int}} = \lambda\,\vec S_{\text{imp}}\cdot\vec J(0). \tag{12.28}$$
+$$
+H_{\text{int}} = \lambda\,\vec S_{\text{imp}}\cdot\vec J(0). \tag{12.28}
+$$
 
 Affleck-Ludwig 方法的核心思想（第 16 章详述）：红外固定点对应边界 CFT 的共形不变边界条件，可由 $\widehat{su}(2)_k$ WZW 的融合规则确定——单通道 $k=1$ 精确屏蔽给出 $\pi/2$ 相移（费米液体），多通道 $k>2s$ 过屏蔽给出**非费米液体**固定点（分数基态简并度 $g = \sin(\pi(2s+1)/(k+2))/\sin(\pi/(k+2))$）[5]。
 

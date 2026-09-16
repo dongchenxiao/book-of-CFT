@@ -8,7 +8,9 @@
 
 系统初态为 $|\Psi_0\rangle$（哈密顿量 $H_0$ 的基态，含初始关联长度 $\xi_0 \sim 1/m_0$），在 t=0 突变为临界哈密顿量 $H$。纠缠熵的 CFT 结果（第 17.7 节）[2, Eq. (80)]
 
-$$S_A(t) \simeq -\frac{c}{3}\log\tau_0 + \begin{cases} \frac{\pi c t}{6\tau_0} & t < \ell/2 \\ \frac{\pi c \ell}{12\tau_0} & t > \ell/2 \end{cases} . \tag{19.1}$$
+$$
+S_A(t) \simeq -\frac{c}{3}\log\tau_0 + \begin{cases} \frac{\pi c t}{6\tau_0} & t < \ell/2 \\ \frac{\pi c \ell}{12\tau_0} & t > \ell/2 \end{cases} . \tag{19.1}
+$$
 
 **物理**：初始态的纠缠对（拟粒子）以 $|v| \leq 1$ 的速度弹道传播；$t^* = \ell/2$ 时对到达区间外，熵饱和 [2, §7.1.2]。
 
@@ -22,17 +24,23 @@ $$S_A(t) \simeq -\frac{c}{3}\log\tau_0 + \begin{cases} \frac{\pi c t}{6\tau_0} &
 
 两个半无限系统：左侧（温度 $T_l$、化学势 $\mu_l$）+ 右侧（$T_r$、$\mu_r$），在原点连接（淬火协议：t<0 断开，t=0 接通）。问题：长时间极限下任意局域可观测量 $\mathcal O$ 的期待值 [1, Eq. (23)]
 
-$$\langle\mathcal O\rangle_{sta}^{universal} = \lim_{t\to\infty}\lim_{L,\tau_e\to\infty}\tau_e^{d_{\mathcal O}}\langle\mathcal O\rangle_t . \tag{19.2}$$
+$$
+\langle\mathcal O\rangle_{sta}^{universal} = \lim_{t\to\infty}\lim_{L,\tau_e\to\infty}\tau_e^{d_{\mathcal O}}\langle\mathcal O\rangle_t . \tag{19.2}
+$$
 
 ### 19.2.2 手征分解 [1, §4.2]
 
 临界点处涌现平移/洛伦兹/标度不变性 ⟹ 能量密度 h 与动量密度 p 满足流方程
 
-$$\partial_t h + \partial_x p = 0 , \qquad \partial_t p + \partial_x h = 0 \quad\Longrightarrow\quad \bar\partial T = 0,\ \partial\bar T = 0 , \tag{19.3}$$
+$$
+\partial_t h + \partial_x p = 0 , \qquad \partial_t p + \partial_x h = 0 \quad\Longrightarrow\quad \bar\partial T = 0,\ \partial\bar T = 0 , \tag{19.3}
+$$
 
 其中手征分量 [1, Eq. (38)]
 
-$$T = \frac{h+p}{2} , \qquad \bar T = \frac{h-p}{2} . \tag{19.4}$$
+$$
+T = \frac{h+p}{2} , \qquad \bar T = \frac{h-p}{2} . \tag{19.4}
+$$
 
 **关键**：稳态的普适性质由手征 CFT（左行/右行自由度）完全决定——非平衡问题被"手征化"。
 
@@ -40,7 +48,9 @@ $$T = \frac{h+p}{2} , \qquad \bar T = \frac{h-p}{2} . \tag{19.4}$$
 
 长时间极限的稳态密度矩阵 = **boosted Gibbs 系综** [1, Eq. (51)]
 
-$$\rho_{sta} = \mathfrak n\left(e^{-\frac12(\beta_l+\beta_r)H - \frac12(\beta_l-\beta_r)P}\right) , \tag{19.5}$$
+$$
+\rho_{sta} = \mathfrak n\left(e^{-\frac12(\beta_l+\beta_r)H - \frac12(\beta_l-\beta_r)P}\right) , \tag{19.5}
+$$
 
 其中 $\mathfrak n$ 是正规化（product state 展开），$H$、$P$ 为总能量/动量算符。解读：密度矩阵以速度 $\frac{\beta_l-\beta_r}{\beta_l+\beta_r}$ "boosted"，静止系温度 = $\sqrt{T_l T_r}$ [1, §4.3]。
 
@@ -50,7 +60,9 @@ $$\rho_{sta} = \mathfrak n\left(e^{-\frac12(\beta_l+\beta_r)H - \frac12(\beta_l-
 
 临界 1+1D CFT 中能量流与能量密度的稳态值：
 
-$$\langle j\rangle_{sta} = \frac{c\pi}{12\hbar}k_B^2(T_l^2 - T_r^2) , \qquad \langle h\rangle_{sta} = \frac{c\pi}{12\hbar}k_B^2(T_l^2 + T_r^2) . \tag{19.6}$$
+$$
+\langle j\rangle_{sta} = \frac{c\pi}{12\hbar}k_B^2(T_l^2 - T_r^2) , \qquad \langle h\rangle_{sta} = \frac{c\pi}{12\hbar}k_B^2(T_l^2 + T_r^2) . \tag{19.6}
+$$
 
 **注意**：能量流 $\propto T^2$ 而非线性——量子临界输运的非欧姆特征（对温度的非线性响应）。原始结果：Bernard-Doyon 2012 [3]；数值验证：XX 链（自由费米子链，De Luca-Viti-Doyon [4]；海森堡链的验证见 BD 综述所引文献）。线性响应理论中量子热导的 Drude 权重是理想化的 $\delta(\omega)$ 峰（Mazur 不等式 [1, Eq. (3)]）。
 
@@ -58,13 +70,17 @@ $$\langle j\rangle_{sta} = \frac{c\pi}{12\hbar}k_B^2(T_l^2 - T_r^2) , \qquad \la
 
 两次测量协议下能量转移的**标度累积量生成函数（SCGF）**[1, Eq. (62)]
 
-$$F(\lambda) = \frac{c\pi}{12}\begin{cases} \frac{\lambda}{\beta_l(\beta_l-\lambda)} - \frac{\lambda}{\beta_r(\beta_r+\lambda)} & \lambda \in [-\beta_r, \beta_l] \\ \infty & \text{otherwise} \end{cases} . \tag{19.7}$$
+$$
+F(\lambda) = \frac{c\pi}{12}\begin{cases} \frac{\lambda}{\beta_l(\beta_l-\lambda)} - \frac{\lambda}{\beta_r(\beta_r+\lambda)} & \lambda \in [-\beta_r, \beta_l] \\ \infty & \text{otherwise} \end{cases} . \tag{19.7}
+$$
 
 大偏差函数 $I(J) = \sup_\lambda\{\lambda J - F(\lambda)\}$，$p(J_t = J) \approx e^{-tI(J)}$ [1, Eq. (65)(66)]。
 
 **Extended fluctuation relation（EFR）**[1, Eq. (68)]
 
-$$F(\lambda) = \int_0^\lambda dz\,\langle j\rangle_{sta}\big|_{\beta_l - z;\ \beta_r + z} , \tag{19.8}$$
+$$
+F(\lambda) = \int_0^\lambda dz\,\langle j\rangle_{sta}\big|_{\beta_l - z;\ \beta_r + z} , \tag{19.8}
+$$
 
 以及纯透射条件 $S^\star(\Delta H) = -S(\Delta H)$ [1, Eq. (70)]、Cohen-Gallavotti 型涨落关系 $F(\beta_l - \beta_r - \lambda) = F(\lambda)$ [1, Eq. (72)]。
 
@@ -72,23 +88,33 @@ $$F(\lambda) = \int_0^\lambda dz\,\langle j\rangle_{sta}\big|_{\beta_l - z;\ \be
 
 电荷流 [1, Eq. (74)]（BD 约定 $\langle j^q_\pm\rangle_{\beta,\mu} = \pi\mu$）
 
-$$\langle j^q\rangle_{sta} = \pi(\mu_l - \mu_r) , \tag{19.9}$$
+$$
+\langle j^q\rangle_{sta} = \pi(\mu_l - \mu_r) , \tag{19.9}
+$$
 
 ——**弹道输运**（与 Landauer 形式一致）；混合能量-电荷 SCGF [1, Eq. (77)(78)]
 
-$$F(\lambda,\nu) = f(\lambda,\nu|\beta_l,\mu_l) + f(-\lambda,-\nu|\beta_r,\mu_r) , \tag{19.10}$$
+$$
+F(\lambda,\nu) = f(\lambda,\nu|\beta_l,\mu_l) + f(-\lambda,-\nu|\beta_r,\mu_r) , \tag{19.10}
+$$
 
-$$f(\lambda,\nu|\beta,\mu) = \frac{c\pi}{12}\left(\frac{1}{\beta-\lambda}-\frac{1}{\beta}\right) + \frac{\pi}{2}\left(\frac{(\beta\mu+\nu)^2}{\beta-\lambda} - \beta\mu^2\right) . \tag{19.11}$$
+$$
+f(\lambda,\nu|\beta,\mu) = \frac{c\pi}{12}\left(\frac{1}{\beta-\lambda}-\frac{1}{\beta}\right) + \frac{\pi}{2}\left(\frac{(\beta\mu+\nu)^2}{\beta-\lambda} - \beta\mu^2\right) . \tag{19.11}
+$$
 
 ## 19.4 缺陷与界面 [1, §7]
 
 带缺陷的动力学：缺陷由散射映射 $\Theta$（$\psi \to S\psi$ 型）刻画 [1, Eq. (80)]。能量守恒要求 Virasoro 交织条件 [1, Eq. (82)]
 
-$$\Theta\circ(\bar L_n^l + L_n^r) = (L_n^l + \bar L_n^r)\circ\Theta , \tag{19.12}$$
+$$
+\Theta\circ(\bar L_n^l + L_n^r) = (L_n^l + \bar L_n^r)\circ\Theta , \tag{19.12}
+$$
 
 ——与边界 CFT 的 Cardy 条件（第 16 章 (16.3)）同构。例（Majorana 缺陷 $\alpha$）[1, §7.2]
 
-$$\langle j\rangle_{sta} = \frac{\pi\cos^2\alpha}{24}(T_l^2 - T_r^2) . \tag{19.13}$$
+$$
+\langle j\rangle_{sta} = \frac{\pi\cos^2\alpha}{24}(T_l^2 - T_r^2) . \tag{19.13}
+$$
 
 ## 19.5 超出 1D CFT [1, §8]
 

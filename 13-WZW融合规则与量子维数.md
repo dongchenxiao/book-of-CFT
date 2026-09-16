@@ -8,7 +8,9 @@
 
 $SU(2)$ 的有限维不可约表示由自旋 $j=0,1/2,1,\ldots$ 标记，张量积分解 [1, §14.3]：
 
-$$j_1 \otimes j_2 = \bigoplus_{j=|j_1-j_2|}^{j_1+j_2} j, \qquad j_1+j_2-j \in \mathbb{Z}. \tag{13.1}$$
+$$
+j_1 \otimes j_2 = \bigoplus_{j=|j_1-j_2|}^{j_1+j_2} j, \qquad j_1+j_2-j \in \mathbb{Z}. \tag{13.1}
+$$
 
 这是三角不等式，对应 Clebsch-Gordan 级数。
 
@@ -20,13 +22,17 @@ $$j_1 \otimes j_2 = \bigoplus_{j=|j_1-j_2|}^{j_1+j_2} j, \qquad j_1+j_2-j \in \m
 
 $\widehat{su}(2)_k$ 的融合规则 [1, §16.1；2, (232)]：
 
-$$j_1 \times j_2 = \bigoplus_{j=|j_1-j_2|}^{\min(j_1+j_2,\,k-j_1-j_2)} j, \tag{13.2}$$
+$$
+j_1 \times j_2 = \bigoplus_{j=|j_1-j_2|}^{\min(j_1+j_2,\,k-j_1-j_2)} j, \tag{13.2}
+$$
 
 其中 $j$ 的步长为 1（$j_1+j_2-j \in \mathbb{Z}$）。由 $2j_1, 2j_2 \leq k$ 可证 $|j_1-j_2| \leq \min(j_1+j_2,\, k-j_1-j_2)$ 恒成立——**每对可积表示的融合必非空**（至少含 $j = |j_1-j_2|$ 通道；$j_1 = j_2$ 时即真空通道）。
 
 【例】$k=2$：可积表示 $j=0, 1/2, 1$。
 
-$$\frac12 \times \frac12 = 0 \oplus 1, \qquad \frac12 \times 1 = \frac12, \qquad 1 \times 1 = 0. \tag{13.3}$$
+$$
+\frac12 \times \frac12 = 0 \oplus 1, \qquad \frac12 \times 1 = \frac12, \qquad 1 \times 1 = 0. \tag{13.3}
+$$
 
 注意 $1 \times 1$ 在有限 $SU(2)$ 中应给出 $0 \oplus 1 \oplus 2$，但 $j=2 > k/2 = 1$ 被截断：$j=2$ 经仿射 Weyl 反射 $j \to k+1-j = 1$ 折回并带负号，与有限分解中已有的 $j=1$ 项相消（Kac-Walton 机制，见 13.4.1），故只剩 $j=0$。
 
@@ -40,7 +46,9 @@ $$\frac12 \times \frac12 = 0 \oplus 1, \qquad \frac12 \times 1 = \frac12, \qquad
 
 $\widehat{su}(2)_k$ 的特征标 [1, §14.4]：
 
-$$\chi_j(\tau, z) = \frac{\Theta_{2j+1,\,k+2}(\tau, z) - \Theta_{-(2j+1),\,k+2}(\tau, z)}{\eta^3(\tau)}, \tag{13.4}$$
+$$
+\chi_j(\tau, z) = \frac{\Theta_{2j+1,\,k+2}(\tau, z) - \Theta_{-(2j+1),\,k+2}(\tau, z)}{\eta^3(\tau)}, \tag{13.4}
+$$
 
 其中 $\Theta_{m,k}(\tau,z) = \sum_{n\in\mathbb{Z}} q^{k(n+m/(2k))^2} \zeta^{k(n+m/(2k))}$（$\zeta = e^{2\pi i z}$）为广义 theta 函数。$z=0$ 时得标量特征标 $\chi_j(\tau)$。
 
@@ -48,7 +56,9 @@ $$\chi_j(\tau, z) = \frac{\Theta_{2j+1,\,k+2}(\tau, z) - \Theta_{-(2j+1),\,k+2}(
 
 在 $\tau \to -1/\tau$（模 S 变换）下，$\chi_j(-1/\tau) = \sum_{\lambda} S_{j\lambda}\,\chi_\lambda(\tau)$。$S$ 矩阵的显式公式 [1, §14.6；§18.3.2]：
 
-$$S_{j\lambda} = \sqrt{\frac{2}{k+2}}\,\sin\frac{(2j+1)(2\lambda+1)\pi}{k+2}. \tag{13.5}$$
+$$
+S_{j\lambda} = \sqrt{\frac{2}{k+2}}\,\sin\frac{(2j+1)(2\lambda+1)\pi}{k+2}. \tag{13.5}
+$$
 
 【推导主线】（黄砖书 §14.6）：
 
@@ -62,7 +72,9 @@ $$S_{j\lambda} = \sqrt{\frac{2}{k+2}}\,\sin\frac{(2j+1)(2\lambda+1)\pi}{k+2}. \t
 
 第 10 章 (10.5) 已给出 Verlinde 公式 [6]：
 
-$$N_{j_1 j_2}^{\ j_3} = \sum_{\lambda=0}^{k/2} \frac{S_{j_1\lambda}\,S_{j_2\lambda}\,S_{j_3\lambda}}{S_{0\lambda}}. \tag{13.6}$$
+$$
+N_{j_1 j_2}^{\ j_3} = \sum_{\lambda=0}^{k/2} \frac{S_{j_1\lambda}\,S_{j_2\lambda}\,S_{j_3\lambda}}{S_{0\lambda}}. \tag{13.6}
+$$
 
 本节用 $S$ 矩阵 (13.5) 重现截断融合规则 (13.2)。
 
@@ -70,17 +82,25 @@ $$N_{j_1 j_2}^{\ j_3} = \sum_{\lambda=0}^{k/2} \frac{S_{j_1\lambda}\,S_{j_2\lamb
 
 $S$ 矩阵（$k+2=3$）：
 
-$$S = \sqrt{\frac{2}{3}}\begin{pmatrix} \sin\frac{\pi}{3} & \sin\frac{2\pi}{3} \\ \sin\frac{2\pi}{3} & \sin\frac{4\pi}{3} \end{pmatrix} = \sqrt{\frac{2}{3}}\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & -\frac{\sqrt{3}}{2} \end{pmatrix} = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}. \tag{13.7}$$
+$$
+S = \sqrt{\frac{2}{3}}\begin{pmatrix} \sin\frac{\pi}{3} & \sin\frac{2\pi}{3} \\ \sin\frac{2\pi}{3} & \sin\frac{4\pi}{3} \end{pmatrix} = \sqrt{\frac{2}{3}}\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & -\frac{\sqrt{3}}{2} \end{pmatrix} = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}. \tag{13.7}
+$$
 
 Verlinde 计算 $\frac12 \times \frac12$：
 
-$$N_{1/2,\,1/2}^{\ 0} = \sum_{\lambda=0,1/2} \frac{S_{1/2,\lambda}^2\,S_{0,\lambda}}{S_{0,\lambda}} = \left(\frac{1}{\sqrt{2}}\right)^2 + \left(-\frac{1}{\sqrt{2}}\right)^2 = 1. \tag{13.8}$$
+$$
+N_{1/2,\,1/2}^{\ 0} = \sum_{\lambda=0,1/2} \frac{S_{1/2,\lambda}^2\,S_{0,\lambda}}{S_{0,\lambda}} = \left(\frac{1}{\sqrt{2}}\right)^2 + \left(-\frac{1}{\sqrt{2}}\right)^2 = 1. \tag{13.8}
+$$
 
-$$N_{1/2,\,1/2}^{\ 1/2} = \frac{S_{1/2,0}^2 S_{1/2,0}}{S_{0,0}} + \frac{S_{1/2,1/2}^2 S_{1/2,1/2}}{S_{0,1/2}} = \frac{(1/\sqrt{2})^2 \cdot (1/\sqrt{2})}{1/\sqrt{2}} + \frac{(1/\sqrt{2})^2 \cdot (-1/\sqrt{2})}{1/\sqrt{2}} = \frac12 - \frac12 = 0. \tag{13.9}$$
+$$
+N_{1/2,\,1/2}^{\ 1/2} = \frac{S_{1/2,0}^2 S_{1/2,0}}{S_{0,0}} + \frac{S_{1/2,1/2}^2 S_{1/2,1/2}}{S_{0,1/2}} = \frac{(1/\sqrt{2})^2 \cdot (1/\sqrt{2})}{1/\sqrt{2}} + \frac{(1/\sqrt{2})^2 \cdot (-1/\sqrt{2})}{1/\sqrt{2}} = \frac12 - \frac12 = 0. \tag{13.9}
+$$
 
 结果：
 
-$$\frac12 \times \frac12 = 0. \tag{13.10}$$
+$$
+\frac12 \times \frac12 = 0. \tag{13.10}
+$$
 
 这与 (13.2) 一致：$\min(1, 1-1) = 0$，故只有 $j=0$（融合范畴 $\{0, 1/2\}$ 只有真空与一个阿贝尔任意子）。
 
@@ -88,7 +108,9 @@ $$\frac12 \times \frac12 = 0. \tag{13.10}$$
 
 $S$ 矩阵（$k+2=4$）：
 
-$$S_{j\lambda} = \frac{1}{\sqrt{2}}\sin\frac{(2j+1)(2\lambda+1)\pi}{4}. \tag{13.11}$$
+$$
+S_{j\lambda} = \frac{1}{\sqrt{2}}\sin\frac{(2j+1)(2\lambda+1)\pi}{4}. \tag{13.11}
+$$
 
 显式计算：
 
@@ -100,29 +122,37 @@ $$S_{j\lambda} = \frac{1}{\sqrt{2}}\sin\frac{(2j+1)(2\lambda+1)\pi}{4}. \tag{13.
 
 完整矩阵（行列序 $j,\lambda \in \{0,1/2,1\}$）：
 
-$$S = \begin{pmatrix} \frac{1}{2} & \frac{1}{\sqrt{2}} & \frac{1}{2} \\ \frac{1}{\sqrt{2}} & 0 & -\frac{1}{\sqrt{2}} \\ \frac{1}{2} & -\frac{1}{\sqrt{2}} & \frac{1}{2} \end{pmatrix}. \tag{13.12}$$
+$$
+S = \begin{pmatrix} \frac{1}{2} & \frac{1}{\sqrt{2}} & \frac{1}{2} \\ \frac{1}{\sqrt{2}} & 0 & -\frac{1}{\sqrt{2}} \\ \frac{1}{2} & -\frac{1}{\sqrt{2}} & \frac{1}{2} \end{pmatrix}. \tag{13.12}
+$$
 
 可验证 $S\,S^{\mathrm{T}} = \mathbb{1}$（行正交、酉性成立）且 $S^2 = \mathbb{1}$（所有表示自共轭，$C = SS = \mathbb{1}$）。
 
 验证 $\frac12 \times \frac12 = 0 \oplus 1$（(13.3)），用 Verlinde 公式 $N_{ij}^{\ k} = \sum_\lambda S_{i\lambda}S_{j\lambda}\bar{S}_{k\lambda}/S_{0\lambda}$（$S$ 实，$\bar S = S$；行 $S_{1/2,\lambda} = (\frac{1}{\sqrt2}, 0, -\frac{1}{\sqrt2})$，$S_{0,\lambda} = (\frac12, \frac{1}{\sqrt2}, \frac12)$）：
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 N_{1/2,\,1/2}^{\ 0} &= \sum_{\lambda} \frac{S_{1/2,\lambda}^2\,S_{0,\lambda}}{S_{0,\lambda}} = \left(\tfrac{1}{\sqrt2}\right)^2 + 0 + \left(-\tfrac{1}{\sqrt2}\right)^2 = 1,\\[2pt]
 N_{1/2,\,1/2}^{\ 1/2} &= \sum_{\lambda} \frac{S_{1/2,\lambda}^2\,S_{1/2,\lambda}}{S_{0,\lambda}} = \frac{\frac12\cdot\frac{1}{\sqrt2}}{\frac12} + 0 + \frac{\frac12\cdot\left(-\frac{1}{\sqrt2}\right)}{\frac12} = \frac{1}{\sqrt2} - \frac{1}{\sqrt2} = 0,\\[2pt]
 N_{1/2,\,1/2}^{\ 1} &= \sum_{\lambda} \frac{S_{1/2,\lambda}^2\,S_{1,\lambda}}{S_{0,\lambda}} = \frac{\frac12\cdot\frac12}{\frac12} + 0 + \frac{\frac12\cdot\frac12}{\frac12} = 1,
-\end{aligned} \tag{13.13}$$
+\end{aligned} \tag{13.13}
+$$
 
 即 $\frac12 \times \frac12 = 0 \oplus 1$，与 (13.3) 一致。
 
 【解读】更简洁的验证：利用 $S$ 对角化融合矩阵的性质。定义融合矩阵 $(N_{j_1})_{j_2}^{\ j_3} = N_{j_1 j_2}^{\ j_3}$，则 Verlinde 公式等价于 [1, §10.8.2]：
 
-$$N_j = S\,\Lambda_j\,S^{-1}, \qquad (\Lambda_j)_{\lambda\lambda} = \frac{S_{j\lambda}}{S_{0\lambda}}. \tag{13.14}$$
+$$
+N_j = S\,\Lambda_j\,S^{-1}, \qquad (\Lambda_j)_{\lambda\lambda} = \frac{S_{j\lambda}}{S_{0\lambda}}. \tag{13.14}
+$$
 
 对 $k=2$，$j=1/2$：$\Lambda_{1/2} = \mathrm{diag}\left(\frac{S_{1/2,0}}{S_{0,0}}, \frac{S_{1/2,1/2}}{S_{0,1/2}}, \frac{S_{1/2,1}}{S_{0,1}}\right) = \mathrm{diag}(\sqrt{2},\,0,\,-\sqrt{2})$。
 
 $N_{1/2}$ 的特征值为 $\sqrt{2}, 0, -\sqrt{2}$，迹为 0，行列式为 0。直接计算：
 
-$$N_{1/2} = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix} \quad\Longrightarrow\quad (N_{1/2})^2 = \begin{pmatrix} 1 & 0 & 1 \\ 0 & 2 & 0 \\ 1 & 0 & 1 \end{pmatrix} = N_0 + N_1. \tag{13.15}$$
+$$
+N_{1/2} = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix} \quad\Longrightarrow\quad (N_{1/2})^2 = \begin{pmatrix} 1 & 0 & 1 \\ 0 & 2 & 0 \\ 1 & 0 & 1 \end{pmatrix} = N_0 + N_1. \tag{13.15}
+$$
 
 即 $\frac12 \times \frac12 = 0 \oplus 1$——完全正确。
 
@@ -130,7 +160,9 @@ $$N_{1/2} = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix} \q
 
 $S$ 矩阵（$k+2=5$）：$S_{j\lambda} = \sqrt{\frac{2}{5}}\sin\frac{(2j+1)(2\lambda+1)\pi}{5}$。
 
-$$S = \sqrt{\frac{2}{5}}\begin{pmatrix} s_1 & s_2 & s_2 & s_1 \\ s_2 & s_1 & -s_1 & -s_2 \\ s_2 & -s_1 & -s_1 & s_2 \\ s_1 & -s_2 & s_2 & -s_1 \end{pmatrix}, \qquad s_1 = \sin\frac{\pi}{5},\;\; s_2 = \sin\frac{2\pi}{5}. \tag{13.16}$$
+$$
+S = \sqrt{\frac{2}{5}}\begin{pmatrix} s_1 & s_2 & s_2 & s_1 \\ s_2 & s_1 & -s_1 & -s_2 \\ s_2 & -s_1 & -s_1 & s_2 \\ s_1 & -s_2 & s_2 & -s_1 \end{pmatrix}, \qquad s_1 = \sin\frac{\pi}{5},\;\; s_2 = \sin\frac{2\pi}{5}. \tag{13.16}
+$$
 
 化简依据：$\sin\frac{3\pi}{5} = s_2$、$\sin\frac{4\pi}{5} = s_1$、$\sin\frac{6\pi}{5} = -s_1$、$\sin\frac{8\pi}{5} = -s_2$、$\sin\frac{9\pi}{5} = -s_1$、$\sin\frac{12\pi}{5} = s_2$、$\sin\frac{16\pi}{5} = -s_1$。可验证行正交：$S\,S^{\mathrm{T}} = \mathbb{1}$。
 
@@ -140,7 +172,9 @@ $\Lambda_1 = \mathrm{diag}\left(\frac{S_{1,0}}{S_{0,0}},\; \frac{S_{1,1/2}}{S_{0
 
 注意 $2\cos\frac{\pi}{5} = \phi = \frac{1+\sqrt{5}}{2}$（黄金比），$\frac{\sin\frac{2\pi}{5}}{\sin\frac{\pi}{5}} = 2\cos\frac{\pi}{5} = \phi$，$\frac{\sin\frac{\pi}{5}}{\sin\frac{2\pi}{5}} = 1/\phi = \phi - 1$。
 
-$$\Lambda_1 = \mathrm{diag}(\phi,\,-1/\phi,\,-1/\phi,\,\phi). \tag{13.17}$$
+$$
+\Lambda_1 = \mathrm{diag}(\phi,\,-1/\phi,\,-1/\phi,\,\phi). \tag{13.17}
+$$
 
 $N_1^2 = S\Lambda_1^2 S^{-1}$ 的特征值为 $\phi^2,\, 1/\phi^2,\, 1/\phi^2,\, \phi^2$。利用 $\phi^2 = \phi + 1$，可验证 $1\times 1 = 0 + 1$（$N_1^2$ 第 0 行 $= (1,0,1,0)$），与 (13.2) 一致。
 
@@ -150,7 +184,9 @@ $N_1^2 = S\Lambda_1^2 S^{-1}$ 的特征值为 $\phi^2,\, 1/\phi^2,\, 1/\phi^2,\,
 
 对一般仿射代数 $\hat{g}_k$，融合规则由 **Kac-Walton 公式**给出 [1, §16.2；7, 8]：
 
-$$N_{\lambda\mu}^{\ \nu} = \sum_{w \in \hat{W}} \det(w)\; m_{\mu}^{\,k}\!\left(w(\lambda + \rho) - \rho - \nu\right), \tag{13.18}$$
+$$
+N_{\lambda\mu}^{\ \nu} = \sum_{w \in \hat{W}} \det(w)\; m_{\mu}^{\,k}\!\left(w(\lambda + \rho) - \rho - \nu\right), \tag{13.18}
+$$
 
 其中 $\hat{W}$ 为仿射 Weyl 群，$\rho$ 为 Weyl 向量，$m_\mu^k$ 为水平 $k$ 的仿射权格上的 multiplicity 函数（有限 $g$ 的权多重性在仿射格上的周期化）。
 
@@ -164,7 +200,9 @@ $$N_{\lambda\mu}^{\ \nu} = \sum_{w \in \hat{W}} \det(w)\; m_{\mu}^{\,k}\!\left(w
 
 对 $\widehat{su}(2)_k$，三点函数 $\langle \Phi_{j_1}\Phi_{j_2}\Phi_{j_3}\rangle$ 非零的充要条件 [1, (16.83)/(16.86)；su(2) 情形 (16.91)–(16.97)]：
 
-$$j_1 + j_2 + j_3 \leq k, \qquad j_i + j_j \geq j_k \quad (\text{三角不等式}). \tag{13.19}$$
+$$
+j_1 + j_2 + j_3 \leq k, \qquad j_i + j_j \geq j_k \quad (\text{三角不等式}). \tag{13.19}
+$$
 
 第一个条件即"深度约束"：$j_1+j_2+j_3$ 不能超过水平 $k$。这与 (13.2) 等价（将 $j_3 \leq k-j_1-j_2$ 重排即得上界）。
 
@@ -174,7 +212,9 @@ $$j_1 + j_2 + j_3 \leq k, \qquad j_i + j_j \geq j_k \quad (\text{三角不等式
 
 对任意单李代数 $g$，Kac-Walton 公式的 alcove 由**水平 $k$ 的仿射 Weyl 群**定义：可积权 $\lambda$ 满足 $(\lambda, \theta) \leq k$（$\theta$ 为最高根）。融合的**平凡上界**（必要条件）为：
 
-$$(\lambda + \mu + \nu^*, \theta) \leq 2k, \tag{13.20}$$
+$$
+(\lambda + \mu + \nu^*, \theta) \leq 2k, \tag{13.20}
+$$
 
 其中 $\nu^*$ 为 $\nu$ 的共轭表示（$\widehat{su}(2)_k$ 情形 $(\lambda,\theta)=2j$，回到 (13.19) 的 $j_1+j_2+j_3 \leq k$）。一般的深度规则还含**深度参数** $d'$（$0 \leq d' \leq k$），上式只是 $d' = k$ 的平凡端 [1, (16.83)]。
 
@@ -184,11 +224,15 @@ $$(\lambda + \mu + \nu^*, \theta) \leq 2k, \tag{13.20}$$
 
 量子维数 $d_\lambda$ 是融合代数 $\mathcal{F}$ 的**Perron-Frobenius 特征值** [2, (286)–(287)；1, §16.3]：
 
-$$d_\lambda\, d_\mu = \sum_\nu N_{\lambda\mu}^{\ \nu}\, d_\nu, \qquad d_\lambda > 0. \tag{13.21}$$
+$$
+d_\lambda\, d_\mu = \sum_\nu N_{\lambda\mu}^{\ \nu}\, d_\nu, \qquad d_\lambda > 0. \tag{13.21}
+$$
 
 等价地，$d_\lambda$ 是融合矩阵 $N_\lambda$ 的最大本征值。由 Verlinde 公式 (13.6) 直接得到 [1, (16.59)；2, (287)]：
 
-$$\boxed{d_\lambda = \frac{S_{\lambda 0}}{S_{00}}.} \tag{13.22}$$
+$$
+\boxed{d_\lambda = \frac{S_{\lambda 0}}{S_{00}}.} \tag{13.22}
+$$
 
 【推导】将 Verlinde 公式 $\sum_\nu N_{\lambda\mu}^{\ \nu}\,S_{\nu\rho}/S_{0\rho} = (S_{\lambda\rho}/S_{0\rho})(S_{\mu\rho}/S_{0\rho})$ 取 $\rho = 0$，左端即 $\sum_\nu N_{\lambda\mu}^{\ \nu}\,d_\nu$，右端 $d_\lambda d_\mu$。
 
@@ -196,7 +240,9 @@ $$\boxed{d_\lambda = \frac{S_{\lambda 0}}{S_{00}}.} \tag{13.22}$$
 
 代入 $S$ 矩阵 (13.5)：
 
-$$\boxed{d_j = \frac{\sin\frac{(2j+1)\pi}{k+2}}{\sin\frac{\pi}{k+2}}.} \tag{13.23}$$
+$$
+\boxed{d_j = \frac{\sin\frac{(2j+1)\pi}{k+2}}{\sin\frac{\pi}{k+2}}.} \tag{13.23}
+$$
 
 【例】$k=1$：$d_0 = 1$，$d_{1/2} = \frac{\sin(\pi/1.5)}{\sin(\pi/3)} = \frac{\sin(2\pi/3)}{\sin(\pi/3)} = 1$。
 
@@ -208,7 +254,9 @@ $k=3$：$d_0 = 1$，$d_{1/2} = \frac{\sin(2\pi/5)}{\sin(\pi/5)} = 2\cos\frac{\pi
 
 量子维数满足融合代数同态 [1, §16.3]：
 
-$$d_{j_1}\, d_{j_2} = \sum_j N_{j_1 j_2}^{\ j}\, d_j. \tag{13.24}$$
+$$
+d_{j_1}\, d_{j_2} = \sum_j N_{j_1 j_2}^{\ j}\, d_j. \tag{13.24}
+$$
 
 【验证】$k=2$，$j_1 = j_2 = 1/2$：
 
@@ -222,11 +270,15 @@ $k=3$，$j_1=j_2=1/2$：$\phi^2 = \phi + 1$；$1/2 \times 1/2 = 0 \oplus 1$（$\
 
 对一般仿射代数 $\hat{g}_k$，量子维数的 **$q$-dimension 公式** [1, (16.66)/(16.69)]：
 
-$$D_\lambda = \prod_{\alpha > 0} \frac{[(\lambda + \rho, \alpha)]_q}{[(\rho, \alpha)]_q}, \qquad q = e^{i\pi/(k+h^\vee)}, \quad [x]_q = \frac{q^x - q^{-x}}{q - q^{-1}}. \tag{13.25}$$
+$$
+D_\lambda = \prod_{\alpha > 0} \frac{[(\lambda + \rho, \alpha)]_q}{[(\rho, \alpha)]_q}, \qquad q = e^{i\pi/(k+h^\vee)}, \quad [x]_q = \frac{q^x - q^{-x}}{q - q^{-1}}. \tag{13.25}
+$$
 
 对 $\widehat{su}(2)_k$：正根只有 $\alpha$（$(\alpha,\alpha)=2$），$\rho = 1/2$，$(\lambda, \alpha) = 2j$：
 
-$$D_j = \frac{[2j+1]_q}{[1]_q} = \frac{\sin\frac{(2j+1)\pi}{k+2}}{\sin\frac{\pi}{k+2}} = d_j. \tag{13.26}$$
+$$
+D_j = \frac{[2j+1]_q}{[1]_q} = \frac{\sin\frac{(2j+1)\pi}{k+2}}{\sin\frac{\pi}{k+2}} = d_j. \tag{13.26}
+$$
 
 这与 (13.23) 一致。$q$-数公式本质上是 **Weyl 维数公式**的量子变形（$q \to 1$ 时回到有限 $g$ 的维数公式）[1, §16.3]。
 
@@ -266,7 +318,9 @@ $\widehat{su}(2)_1$（$c=1$）有 2 个表示 $j=0, 1/2$。但凝聚态物理中
 
 **拓扑纠缠熵**（第 22 章 (22.2)）[3；10]：
 
-$$\gamma_{\text{topo}} = \ln \mathcal{D} = \ln 2. \tag{13.27}$$
+$$
+\gamma_{\text{topo}} = \ln \mathcal{D} = \ln 2. \tag{13.27}
+$$
 
 ### 13.6.4 实例二：$\widehat{su}(2)_3$ 整数自旋子范畴与 Fibonacci 任意子
 
@@ -283,7 +337,9 @@ $d_\tau = \phi \approx 1.618$（非整数，非阿贝尔）。总维数 $\mathca
 
 **拓扑纠缠熵**：
 
-$$\gamma_{\text{topo}}^{\text{Fib}} = \ln \mathcal{D}_{\text{Fib}} = \frac{1}{2}\ln(1+\phi^2) = \frac{1}{2}\ln\frac{5+\sqrt{5}}{2} \approx 0.643. \tag{13.28}$$
+$$
+\gamma_{\text{topo}}^{\text{Fib}} = \ln \mathcal{D}_{\text{Fib}} = \frac{1}{2}\ln(1+\phi^2) = \frac{1}{2}\ln\frac{5+\sqrt{5}}{2} \approx 0.643. \tag{13.28}
+$$
 
 与 13.6.3 对照：Ising 任意子理论 = $\widehat{su}(2)_2$ 的**全范畴**（$j = 0, 1/2, 1 \leftrightarrow 1, \psi, \sigma$），而 Fibonacci = $\widehat{su}(2)_3$ 的整数自旋**子范畴**（$\cong SO(3)_3$）——两者水平不同、取法也不同。
 
@@ -297,13 +353,17 @@ $\widehat{su}(2)_3$（$c=9/5$）有 4 个表示 $j=0, 1/2, 1, 3/2$。其任意�
 
 对任意 $\widehat{su}(2)_k$，总维数 [3；10]（Wen 拓扑相综述 [3]；Kitaev-Preskill [10]）：
 
-$$\mathcal{D}^2 = \sum_{j=0}^{k/2} d_j^2 = \frac{1}{\sin^2\frac{\pi}{k+2}}\sum_{n=1}^{k+1}\sin^2\frac{n\pi}{k+2} = \frac{k+2}{2\sin^2\frac{\pi}{k+2}}. \tag{13.29}$$
+$$
+\mathcal{D}^2 = \sum_{j=0}^{k/2} d_j^2 = \frac{1}{\sin^2\frac{\pi}{k+2}}\sum_{n=1}^{k+1}\sin^2\frac{n\pi}{k+2} = \frac{k+2}{2\sin^2\frac{\pi}{k+2}}. \tag{13.29}
+$$
 
 【推导】$j$ 以半整数步长从 $0$ 取到 $k/2$，故 $2j+1$ 遍历 $1$ 到 $k+1$ 的**全部整数**（并非只有奇数）；利用 $\sum_{n=1}^{N-1}\sin^2\frac{n\pi}{N} = \frac{N}{2}$（$N = k+2$）即得。自检：$k=1 \to \mathcal{D}^2 = 2$（$\mathcal{D} = 2$，Ising，与 13.6.3 一致）；$k=2 \to \mathcal{D}^2 = 4$；$k=3 \to \mathcal{D}^2 = 2 + 2\phi^2 \approx 7.236$。
 
 拓扑纠缠熵（第 22 章 (22.2)）：
 
-$$\gamma_{\text{topo}} = \ln \mathcal{D} = \frac{1}{2}\ln\frac{k+2}{2\sin^2\frac{\pi}{k+2}}. \tag{13.30}$$
+$$
+\gamma_{\text{topo}} = \ln \mathcal{D} = \frac{1}{2}\ln\frac{k+2}{2\sin^2\frac{\pi}{k+2}}. \tag{13.30}
+$$
 
 ## 13.7 预告：$Z_k$ 任意子与 Read-Rezayi 系列
 

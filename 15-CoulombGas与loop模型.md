@@ -8,17 +8,23 @@
 
 考虑自由玻色子 X（中心荷 1）加上**背景电荷项**（线性膨胀项）[1, §9.1]：
 
-$$S = \frac{1}{8\pi}\int d^2x\ (\partial X)^2 + i\,\frac{e_0}{4\pi}\sqrt{\frac{g}{2}}\int d^2x\ \sqrt g\,R\,X , \tag{15.1}$$
+$$
+S = \frac{1}{8\pi}\int d^2x\ (\partial X)^2 + i\,\frac{e_0}{4\pi}\sqrt{\frac{g}{2}}\int d^2x\ \sqrt g\,R\,X , \tag{15.1}
+$$
 
 背景电荷 $e_0$ 改变理论的中心荷 [1, §9.1；2, §6.2]：
 
-$$c = 1 - \frac{3e_0^2}{2} . \tag{15.2}$$
+$$
+c = 1 - \frac{3e_0^2}{2} . \tag{15.2}
+$$
 
 ### 15.1.2 顶点算符的权重
 
 顶点算符 $V_\alpha = :e^{i\alpha X}:$ 的权重（在背景电荷下修正）[1, §9.1.2]：
 
-$$h_\alpha = \frac{\alpha(\alpha - 2e_0)}{4} . \tag{15.3}$$
+$$
+h_\alpha = \frac{\alpha(\alpha - 2e_0)}{4} . \tag{15.3}
+$$
 
 （对照无背景荷情形 (3.17)：$h = \alpha'p^2/4$ 型。现代记号（Ribault [4, §4.1]）：$T = -(JJ) - Q\partial J$，$\mathcal U_\alpha$ 的权重 $h_\alpha = \alpha(Q-\alpha)/2$ 型，约定不同但物理相同。）
 
@@ -26,9 +32,13 @@ $$h_\alpha = \frac{\alpha(\alpha - 2e_0)}{4} . \tag{15.3}$$
 
 最小模型 M_m 对应 $e_0$ 由 $c = 1 - 3e_0^2/2$ 与 (6.6) 定出 [1, §9.1.1]。初级场 $\phi_{r,s}$ 对应顶点算符 $V_{\alpha_{r,s}}$，其中 [1, §9.1.2]
 
-$$\alpha_{r,s} = \frac{(1-r)}{2}\alpha_- + \frac{(1-s)}{2}\alpha_+ , \qquad \alpha_\pm = e_0 \pm \sqrt{e_0^2 - 2} , \tag{15.4}$$
+$$
+\alpha_{r,s} = \frac{(1-r)}{2}\alpha_- + \frac{(1-s)}{2}\alpha_+ , \qquad \alpha_\pm = e_0 \pm \sqrt{e_0^2 - 2} , \tag{15.4}
+$$
 
 且权重 $h_{r,s} = h_{\alpha_{r,s}}$ 与 (6.7) 一致（这是 (6.7) 的**第二个推导**：由 Coulomb gas 自由场直接给出）。
+
+【记号说明】$\alpha_\pm$ 的具体分支与 $\sqrt2$ 归一化的吸收位置有关；本节数值均采用黄砖书 [1] §9.2 的实电荷分支（与 (6.7) 一致），字面联立 (15.2)–(15.4) 时注意此点。
 
 ## 15.2 屏蔽算符与关联函数
 
@@ -36,7 +46,9 @@ $$\alpha_{r,s} = \frac{(1-r)}{2}\alpha_- + \frac{(1-s)}{2}\alpha_+ , \qquad \alp
 
 球面上背景电荷 $e_0$ 要求关联函数中插入**屏蔽算符**（screening charges）[1, §9.2；2, §6.2]：
 
-$$V_{-2\alpha_\pm} = :e^{-2i\alpha_\pm X}: \qquad \text{（荷守恒条件）} . \tag{15.5}$$
+$$
+V_{-2\alpha_\pm} = :e^{-2i\alpha_\pm X}: \qquad \text{（荷守恒条件）} . \tag{15.5}
+$$
 
 一般关联函数 $\langle V_{\alpha_1}\cdots V_{\alpha_N}\rangle$ 需满足 $\sum \alpha_i - 2e_0 = 0$（球面 Gauss 约束），不足时插入 n 个屏蔽算符积分 $\int d^2u\ V_{-2\alpha}(u)$（n 由荷守恒定）[1, §9.2]。
 
@@ -44,7 +56,9 @@ $$V_{-2\alpha_\pm} = :e^{-2i\alpha_\pm X}: \qquad \text{（荷守恒条件）} .
 
 三点函数（结构常数）化为**屏蔽积分的（超）几何积分** [1, §9.2.3；2, §6.2]：
 
-$$C_{(r_1,s_1),(r_2,s_2),(r_3,s_3)} \propto \int \prod d^2u_i \prod_{i<j} |u_i - u_j|^{4\alpha_+\alpha_- - 2}\,\prod_{i,a} |u_i - z_a|^{2\alpha_i\alpha_+} , \tag{15.6}$$
+$$
+C_{(r_1,s_1),(r_2,s_2),(r_3,s_3)} \propto \int \prod d^2u_i \prod_{i<j} |u_i - u_j|^{4\alpha_+\alpha_- - 2}\,\prod_{i,a} |u_i - z_a|^{2\alpha_i\alpha_+} , \tag{15.6}
+$$
 
 可显式积出（Dotsenko-Fateev 公式 [5]），给出**所有最小模型的结构常数**——这是"CFT 数据完备计算"的经典工具 [1, §9.3]。
 
@@ -58,7 +72,9 @@ $$C_{(r_1,s_1),(r_2,s_2),(r_3,s_3)} \propto \int \prod d^2u_i \prod_{i<j} |u_i -
 
 把 SOS 的等高线视为**环（loop）**：每个 loop 权重 n（O(n) 模型）或由高度色（RSOS 型）[2, §6.1]：
 
-$$Z_{\text{loop}} = \sum_{\text{环构型}} n^{\#\text{环}} \,t^{\#\text{边长}} , \tag{15.7}$$
+$$
+Z_{\text{loop}} = \sum_{\text{环构型}} n^{\#\text{环}} \,t^{\#\text{边长}} , \tag{15.7}
+$$
 
 环的"无色/有色"结构与玻色子（或最小模型）对应 [2, §6.1；1, §7.4.6]。
 

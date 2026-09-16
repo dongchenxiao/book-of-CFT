@@ -8,7 +8,9 @@
 
 由共形对称性（T 权重 (2,0) 的"准初级"变换性质 + 对称性要求），T·T OPE 最一般形式为 [1, §4.4 开篇；4, (3.1)]：
 
-$$T(z)\,T(w) = \frac{c/2}{(z-w)^4} + \frac{2\,T(w)}{(z-w)^2} + \frac{\partial T(w)}{z-w} + \text{正则} . \tag{4.1}$$
+$$
+T(z)\,T(w) = \frac{c/2}{(z-w)^4} + \frac{2\,T(w)}{(z-w)^2} + \frac{\partial T(w)}{z-w} + \text{正则} . \tag{4.1}
+$$
 
 【关键点】
 1. **没有 $(z-w)^{-3}$ 项**：OPE 必须在 $z \leftrightarrow w$ 下对称（对时间有序关联函数成立），奇次幂被排除 [1, §4.4]。
@@ -19,15 +21,21 @@ $$T(z)\,T(w) = \frac{c/2}{(z-w)^4} + \frac{2\,T(w)}{(z-w)^2} + \frac{\partial T(
 
 从 (4.1) 积分（对 $\epsilon$ 的围道）得到 T 的无穷小变换律 [1, (4.30)]：
 
-$$\delta_\epsilon T = -\epsilon\,\partial T - 2\epsilon'\,T - \frac{c}{12}\,\epsilon''' , \tag{4.2}$$
+$$
+\delta_\epsilon T = -\epsilon\,\partial T - 2\epsilon'\,T - \frac{c}{12}\,\epsilon''' , \tag{4.2}
+$$
 
 有限版本（$z \to \tilde z(z)$）[1, (4.31)]：
 
-$$\tilde T(\tilde z) = \left(\frac{\partial \tilde z}{\partial z}\right)^{-2}\left[T(z) - \frac{c}{12}\,S(\tilde z, z)\right] , \tag{4.3}$$
+$$
+\tilde T(\tilde z) = \left(\frac{\partial \tilde z}{\partial z}\right)^{-2}\left[T(z) - \frac{c}{12}\,S(\tilde z, z)\right] , \tag{4.3}
+$$
 
 其中 Schwarzian 导数 [1, (4.32)；4, (3.3)]
 
-$$S(\tilde z, z) = \frac{\tilde z'''}{\tilde z'} - \frac{3}{2}\left(\frac{\tilde z''}{\tilde z'}\right)^2 . \tag{4.4}$$
+$$
+S(\tilde z, z) = \frac{\tilde z'''}{\tilde z'} - \frac{3}{2}\left(\frac{\tilde z''}{\tilde z'}\right)^2 . \tag{4.4}
+$$
 
 **$c\neq 0$ 时 T 不是准初级场**——这就是"中心荷 = 共形反常"的体现（第 4.3.2 节 Weyl 反常即此）[2, §5.4]。
 
@@ -37,7 +45,9 @@ $$S(\tilde z, z) = \frac{\tilde z'''}{\tilde z'} - \frac{3}{2}\left(\frac{\tilde
 
 T(z) 全纯 ⟹ Laurent 展开 [1, (4.48)]：
 
-$$T(z) = \sum_{n\in\mathbb Z} \frac{L_n}{z^{n+2}} , \qquad L_n = \oint \frac{dz}{2\pi i}\, z^{n+1}\,T(z) . \tag{4.5}$$
+$$
+T(z) = \sum_{n\in\mathbb Z} \frac{L_n}{z^{n+2}} , \qquad L_n = \oint \frac{dz}{2\pi i}\, z^{n+1}\,T(z) . \tag{4.5}
+$$
 
 $L_n$ 是变换 $\delta z = z^{n+1}$ 的守恒荷（对照 (3.3)）[1, §4.5.1]。
 
@@ -45,7 +55,9 @@ $L_n$ 是变换 $\delta z = z^{n+1}$ 的守恒荷（对照 (3.3)）[1, §4.5.1]�
 
 关键技巧：$[L_m, L_n] = \oint_{|z|>|w|} \frac{dz}{2\pi i} \oint \frac{dw}{2\pi i} z^{m+1} w^{n+1} T(z)T(w) - (z\leftrightarrow w)$。用**径向编序**的围道差（两个围道的差 = 收缩到一个围道）[1, §4.5.2；3, §4.2]：
 
-$$[L_m, L_n] = \oint_0 \frac{dw}{2\pi i}\, w^{n+1}\,\oint_{w} \frac{dz}{2\pi i}\, z^{m+1}\,\text{(T·T OPE 奇异项)} . \tag{4.6}$$
+$$
+[L_m, L_n] = \oint_0 \frac{dw}{2\pi i}\, w^{n+1}\,\oint_{w} \frac{dz}{2\pi i}\, z^{m+1}\,\text{(T·T OPE 奇异项)} . \tag{4.6}
+$$
 
 ### 4.2.3 代入 OPE
 
@@ -57,11 +69,15 @@ $$[L_m, L_n] = \oint_0 \frac{dw}{2\pi i}\, w^{n+1}\,\oint_{w} \frac{dz}{2\pi i}\
 
 于是
 
-$$[L_m, L_n] = \oint_0 \frac{dw}{2\pi i}\,w^{n+1}\left[2(m+1)w^m\,T(w) + w^{m+1}\,\partial T(w) + \frac{c}{12}m(m^2-1)\,w^{m-2}\right] .$$
+$$
+[L_m, L_n] = \oint_0 \frac{dw}{2\pi i}\,w^{n+1}\left[2(m+1)w^m\,T(w) + w^{m+1}\,\partial T(w) + \frac{c}{12}m(m^2-1)\,w^{m-2}\right] .
+$$
 
-第一、二项合起来 = $\oint \frac{dw}{2\pi i}\, w^{n+m+1}\left[(2m+2)\,T + w\,\partial T\right]$。利用分部积分 $\oint dw\, w^{N}\,\partial T = -(N+1)\oint dw\, w^{N-1} T$（对 $N = n+m+1$）：
+第一、二项合起来 = $\oint \frac{dw}{2\pi i}\, w^{n+m+1}\left[(2m+2)\,T + w\,\partial T\right]$。利用分部积分 $\oint dw\, w^{N}\,\partial T = -N\oint dw\, w^{N-1} T$（对第二项 $w\,\partial T$，即 $N = n+m+2$，给出因子 $-(n+m+2)$）：
 
-$$= \oint \frac{dw}{2\pi i} w^{n+m+1}\left[2(m+1) - (n+m+1)\right] T(w) = \oint \frac{dw}{2\pi i} (m-n)\,w^{n+m+1} T .$$
+$$
+= \oint \frac{dw}{2\pi i} w^{n+m+1}\left[2(m+1) - (n+m+2)\right] T(w) = \oint \frac{dw}{2\pi i} (m-n)\,w^{n+m+1} T .
+$$
 
 再用 (4.5) 的逆：$\oint \frac{dw}{2\pi i} w^{n+m+1} T(w) = L_{n+m}$。中心项：$\frac{c}{12}m(m^2-1)\,\delta_{m+n,0}$（只有 $n+m-2 = -2$，即 $n+m = 0$ 时非零）。
 
@@ -69,7 +85,9 @@ $$= \oint \frac{dw}{2\pi i} w^{n+m+1}\left[2(m+1) - (n+m+1)\right] T(w) = \oint 
 
 【定理】（**Virasoro 代数**）[1, (4.5.2)；2, (6.2.13)；4, (3.8a)；3, §4.2]：
 
-$$\boxed{\;[L_m, L_n] = (m-n)\,L_{m+n} + \frac{c}{12}\,m(m^2-1)\,\delta_{m+n,0}\;} \tag{4.7}$$
+$$
+\boxed{\;[L_m, L_n] = (m-n)\,L_{m+n} + \frac{c}{12}\,m(m^2-1)\,\delta_{m+n,0}\;} \tag{4.7}
+$$
 
 - $c=0$：回到 Witt 代数 (2.9)。中心项 = 中心扩张，$c$ 是其唯一参数 [4, (3.8a)]。
 - 直觉：$L_n$ 是"$z^{n+1}$ 型变换的荷"；量子化时对易子获得异常（中心）项，来自正常序（Casimir 效应）[1, §4.5.2]。
@@ -81,17 +99,23 @@ $$\boxed{\;[L_m, L_n] = (m-n)\,L_{m+n} + \frac{c}{12}\,m(m^2-1)\,\delta_{m+n,0}\
 
 柱面 ↔ 平面映射 $z = e^{-iw}$（w 沿柱面轴向）。用 Schwarzian 计算 [1, §4.4.1；5, (5.4)–(5.8)]：
 
-$$T_{cyl}(w) = -z^2 T_{plane}(z) + \frac{c}{24} . \tag{4.8}$$
+$$
+T_{cyl}(w) = -z^2 T_{plane}(z) + \frac{c}{24} . \tag{4.8}
+$$
 
 【物理解读】柱面上的真空（Casimir）能量为 [1, (4.34)；5, (5.9)]
 
-$$E_0 = -\frac{2\pi\,(c + \bar c)}{24} = -\frac{\pi c}{6} , \tag{4.9}$$
+$$
+E_0 = -\frac{2\pi\,(c + \bar c)}{24} = -\frac{\pi c}{6} , \tag{4.9}
+$$
 
-（对 $c = \bar c$）。自由标量：$E_0/2\pi = -1/24$（每模 $-1/2$ 零点能之和，无正则化把戏）[1, §4.4.1]。
+（对 $c = \bar c$）。自由标量（$c=\bar c=1$，完整非手征理论）：$E_0/2\pi = -1/12$（每个手征 sector 各贡献 $-c/24 = -1/24$；每模 $-1/2$ 零点能之和，无正则化把戏）[1, §4.4.1]。
 
 **应用（Lüscher 项）**：宽度 L 条带中的真空能量 [5, (6.4)]
 
-$$E(L) = fL - \frac{\pi c}{6L} , \tag{4.10}$$
+$$
+E(L) = fL - \frac{\pi c}{6L} , \tag{4.10}
+$$
 
 ——有限尺寸标度的核心公式（第 16 章；QCD 通量管 $c=2$）[1, §4.4.1]。
 
@@ -99,7 +123,9 @@ $$E(L) = fL - \frac{\pi c}{6L} , \tag{4.10}$$
 
 T 的无迹性在量子层面被反常破坏 [1, (4.35)；5, (6.5)]：
 
-$$\langle T^\alpha{}_\alpha\rangle = -\frac{c}{12}\,R , \tag{4.11}$$
+$$
+\langle T^\alpha{}_\alpha\rangle = -\frac{c}{12}\,R , \tag{4.11}
+$$
 
 $R$ 为 Ricci 标量。推导要点：$T_{z\bar z}$ 与 $T$ 的接触项 OPE 给出对曲率的响应 [5, (6.7)–(6.19)]。推论 [1, §4.4.2]：
 
@@ -111,7 +137,9 @@ $R$ 为 Ricci 标量。推导要点：$T_{z\bar z}$ 与 $T$ 的接触项 OPE 给
 
 环面配分函数 $Z(\beta) = \text{Tr}\, e^{-\beta H}$（柱面，半径 R）：模不变性（第 10 章）在高能端给出 Cardy 公式 [1, (4.44)；5, (6.20)–(6.26)]：
 
-$$\rho(E) \sim e^{2\pi\sqrt{\frac{c}{6}\left(ER - \frac{c}{24}\right)}} . \tag{4.12}$$
+$$
+\rho(E) \sim e^{2\pi\sqrt{\frac{c}{6}\left(ER - \frac{c}{24}\right)}} . \tag{4.12}
+$$
 
 即 **c 决定高能态密度**。原始文献：Cardy 1986 [6] 与 Blöte-Cardy-Nightingale 1986 [7]（后者首次用有限尺寸谱测量中心荷）。这是"c = 自由度数的物理量度"的严格表述，也是第 20 章 BTZ 黑洞熵计数的工具 [8, §3.2]。
 

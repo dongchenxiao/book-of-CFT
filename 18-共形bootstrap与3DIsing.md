@@ -25,13 +25,19 @@ bootstrap 的哲学：**任何临界普适类 = RG 固定点 = 一个 CFT**。CF
 
 对全同标量 σ（维数 $\Delta_\sigma$），四点函数按 s 道 OPE 展开 [1, Eq. (40)(43)]
 
-$$\langle\sigma\sigma\sigma\sigma\rangle = \frac{1}{(z\bar z)^{\Delta_\sigma}}\sum_{\mathcal O}\lambda_{\sigma\sigma\mathcal O}^2\,g_{\Delta_{\mathcal O},\ell_{\mathcal O}}(z,\bar z) , \tag{18.1}$$
+$$
+\langle\sigma\sigma\sigma\sigma\rangle = \frac{1}{(z\bar z)^{\Delta_\sigma}}\sum_{\mathcal O}\lambda_{\sigma\sigma\mathcal O}^2\,g_{\Delta_{\mathcal O},\ell_{\mathcal O}}(z,\bar z) , \tag{18.1}
+$$
 
 其中 $u = z\bar z$、$v = (1-z)(1-\bar z)$ 为交叉比 [1, Eq. (31)]。**交叉对称性**（t 道与 s 道一致）给出 [1, Eq. (94)(95)；2, Eq. (188)]
 
-$$\boxed{\;\sum_{\mathcal O}\lambda_{\sigma\sigma\mathcal O}^2\,F_{\Delta_{\mathcal O},\ell_{\mathcal O}}^{\Delta_\sigma}(z,\bar z) = 0\;} \tag{18.2}$$
+$$
+\boxed{\;\sum_{\mathcal O}\lambda_{\sigma\sigma\mathcal O}^2\,F_{\Delta_{\mathcal O},\ell_{\mathcal O}}^{\Delta_\sigma}(z,\bar z) = 0\;} \tag{18.2}
+$$
 
-$$F_{\Delta,\ell}^{\Delta_\sigma}(z,\bar z) \equiv \big((1-z)(1-\bar z)\big)^{\Delta_\sigma}g_{\Delta,\ell}(z,\bar z) - (z\bar z)^{\Delta_\sigma}g_{\Delta,\ell}(1-z,1-\bar z) . \tag{18.3}$$
+$$
+F_{\Delta,\ell}^{\Delta_\sigma}(z,\bar z) \equiv \big((1-z)(1-\bar z)\big)^{\Delta_\sigma}g_{\Delta,\ell}(z,\bar z) - (z\bar z)^{\Delta_\sigma}g_{\Delta,\ell}(1-z,1-\bar z) . \tag{18.3}
+$$
 
 【解读】(18.2) 是**正系数向量和为零**：$\lambda^2 \geq 0$（实性，来自反射正性 [1, Eq. (37)]），而 $F$ 只依赖假设的谱——这是数值方法的起点 [2, §10.4]。
 
@@ -43,7 +49,9 @@ $$F_{\Delta,\ell}^{\Delta_\sigma}(z,\bar z) \equiv \big((1-z)(1-\bar z)\big)^{\D
 
 【定理】（Casimir 方程）[1, Eq. (49)–(51)；2, Eq. (159)(164)(165)]
 
-$$\mathcal D\,g_{\Delta,\ell} = C_{\Delta,\ell}\,g_{\Delta,\ell} , \qquad C_{\Delta,\ell} = \Delta(\Delta-d) + \ell(\ell+d-2) , \tag{18.4}$$
+$$
+\mathcal D\,g_{\Delta,\ell} = C_{\Delta,\ell}\,g_{\Delta,\ell} , \qquad C_{\Delta,\ell} = \Delta(\Delta-d) + \ell(\ell+d-2) , \tag{18.4}
+$$
 
 其中 $\mathcal D$ 是二阶微分算子（$\mathcal D = \mathcal D_z + \mathcal D_{\bar z} + \cdots$）。$C_{\Delta,\ell}$ 是 Casimir 本征值（$SO(d+1,1)$ 的第二 Casimir）。
 
@@ -51,13 +59,19 @@ $$\mathcal D\,g_{\Delta,\ell} = C_{\Delta,\ell}\,g_{\Delta,\ell} , \qquad C_{\De
 
 定义超几何函数
 
-$$k_\beta(x) = x^{\beta/2}\,{}_2F_1\!\left(\frac{\beta-\Delta_{12}}2,\frac{\beta+\Delta_{34}}2;\beta;x\right) , \tag{18.5}$$
+$$
+k_\beta(x) = x^{\beta/2}\,{}_2F_1\!\left(\frac{\beta-\Delta_{12}}2,\frac{\beta+\Delta_{34}}2;\beta;x\right) , \tag{18.5}
+$$
 
 则 d=2 与 d=4 的块有闭式 [1, Eq. (57)(58)]：
 
-$$d{=}2:\quad g_{\Delta,\ell} = \frac{1}{(-2)^\ell(1+\delta_{\ell0})}\big[k_{\Delta+\ell}(z)k_{\Delta-\ell}(\bar z) + (z\leftrightarrow\bar z)\big] , \tag{18.6}$$
+$$
+d{=}2:\quad g_{\Delta,\ell} = \frac{1}{(-2)^\ell(1+\delta_{\ell0})}\big[k_{\Delta+\ell}(z)k_{\Delta-\ell}(\bar z) + (z\leftrightarrow\bar z)\big] , \tag{18.6}
+$$
 
-$$d{=}4:\quad g_{\Delta,\ell} = \frac{1}{(-2)^\ell}\frac{z\bar z}{z-\bar z}\big[k_{\Delta+\ell}(z)k_{\Delta-\ell-2}(\bar z) - (z\leftrightarrow\bar z)\big] . \tag{18.7}$$
+$$
+d{=}4:\quad g_{\Delta,\ell} = \frac{1}{(-2)^\ell}\frac{z\bar z}{z-\bar z}\big[k_{\Delta+\ell}(z)k_{\Delta-\ell-2}(\bar z) - (z\leftrightarrow\bar z)\big] . \tag{18.7}
+$$
 
 奇数维（如 d=3）无闭式，用递推（见下）。
 
@@ -65,15 +79,21 @@ $$d{=}4:\quad g_{\Delta,\ell} = \frac{1}{(-2)^\ell}\frac{z\bar z}{z-\bar z}\big[
 
 在交叉点 $z = \bar z = 1/2$ 附近做 Taylor 展开是数值方法的关键。**径向坐标**（Hogervorst-Rychkov [11]）
 
-$$\rho = \frac{z}{(1+\sqrt{1-z})^2} , \quad z = \frac{4\rho}{(1+\rho)^2} , \tag{18.8}$$
+$$
+\rho = \frac{z}{(1+\sqrt{1-z})^2} , \quad z = \frac{4\rho}{(1+\rho)^2} , \tag{18.8}
+$$
 
 把收敛域变为 $|\rho| < 1$（去掉割线 $(1,+\infty)$），且 $z=\bar z=1/2$ 对应 $r_* = 3-2\sqrt2 \approx 0.17$ [1, §III.F.5]。块展开
 
-$$g_{\Delta,\ell}(u,v) = r^{\Delta}\sum_{m=0}^\infty r^m \sum_j w(m,j)\,\text{Geg}_j(\eta) , \tag{18.9}$$
+$$
+g_{\Delta,\ell}(u,v) = r^{\Delta}\sum_{m=0}^\infty r^m \sum_j w(m,j)\,\text{Geg}_j(\eta) , \tag{18.9}
+$$
 
 系数 $w(m,j)$ 由递推计算：**Casimir 递推** [1, Eq. (63)] 或**极点递推**（把 g 视为 Δ 的亚纯函数，极点 $\Delta = \Delta_A^*$ 处的残差是另一块的倍数）[1, Eq. (64)–(69)]。极点递推给出**有理逼近**（SDP 的关键）[1, Eq. (71)(72)]
 
-$$\partial_r^m\partial_\eta^n g_{\Delta,\ell}(r_*,\eta_*) = (4r_*)^{\Delta}\frac{P_N^{mn}(\Delta)}{Q_N(\Delta)} + \mathcal O(r_*^{N-m}) , \tag{18.10}$$
+$$
+\partial_r^m\partial_\eta^n g_{\Delta,\ell}(r_*,\eta_*) = (4r_*)^{\Delta}\frac{P_N^{mn}(\Delta)}{Q_N(\Delta)} + \mathcal O(r_*^{N-m}) , \tag{18.10}
+$$
 
 且幺正理论中 $Q_N > 0$（极点在幺正界之下）[1, §III.F.5]。软件：SDPB [12]、PyCFTBoot、JuliBoots。
 
@@ -83,7 +103,9 @@ $$\partial_r^m\partial_\eta^n g_{\Delta,\ell}(r_*,\eta_*) = (4r_*)^{\Delta}\frac
 
 在 $z=\bar z=1/2$ 对 (18.2) 求导数，得到向量方程 [1, Eq. (98)–(101)]
 
-$$0 = \sum_{\mathcal O}\lambda_{\sigma\sigma\mathcal O}^2\,\vec F_{\Delta_{\mathcal O},\ell_{\mathcal O}}^{\Delta_\sigma} , \tag{18.11}$$
+$$
+0 = \sum_{\mathcal O}\lambda_{\sigma\sigma\mathcal O}^2\,\vec F_{\Delta_{\mathcal O},\ell_{\mathcal O}}^{\Delta_\sigma} , \tag{18.11}
+$$
 
 【算法】（分离平面）若存在泛函 $\vec\alpha$ 使得 $\vec\alpha\cdot\vec F_{\mathcal O^*} > 0$（对假设的算子）且 $\vec\alpha\cdot\vec F_{\Delta,\ell} \geq 0$（对所有允许的算子），则假设的谱被排除 [2, §10.4；1, §IV.A]。由此得到**上界曲线** $\Delta_{\max}(\Delta_\sigma)$。
 
@@ -91,7 +113,9 @@ $$0 = \sum_{\mathcal O}\lambda_{\sigma\sigma\mathcal O}^2\,\vec F_{\Delta_{\math
 
 混合关联子系统 $\{\langle\sigma\sigma\sigma\sigma\rangle, \langle\sigma\sigma\epsilon\epsilon\rangle, \langle\epsilon\epsilon\epsilon\epsilon\rangle\}$ [1, Eq. (103)–(105)]：OPE 系数对 $(\lambda_{\sigma\sigma\mathcal O}, \lambda_{\epsilon\epsilon\mathcal O})$ 二次型出现 ⟹ 半正定矩阵约束
 
-$$\vec\alpha\cdot\vec V_{\Delta,\ell} \succeq 0 \quad (2\times2 \text{ 或 } N\times N) . \tag{18.12}$$
+$$
+\vec\alpha\cdot\vec V_{\Delta,\ell} \succeq 0 \quad (2\times2 \text{ 或 } N\times N) . \tag{18.12}
+$$
 
 用 Hilbert 的 SOS 定理把有理函数化为多项式（$P(x) = a(x) + xb(x)$）[1, Eq. (106)–(113)]，交给 **SDPB** 求解器 [12]。2D 的验证：只用全局共形对称 + 幺正性，$\Lambda=28$ 时给 $\Delta_\epsilon \leq 1.0000005$（距精确值 1 仅 5×10⁻⁷）——完全没有使用 Virasoro 对称！[2, §10.7]
 
@@ -107,7 +131,9 @@ $$\vec\alpha\cdot\vec V_{\Delta,\ell} \succeq 0 \quad (2\times2 \text{ 或 } N\t
 
 定义应力张量结构常数比（归一化后度量"自由 vs 相互作用"的程度，PRV [1, Eq. (123)]）：
 
-$$\frac{C_T^{\rm Ising}}{C_T^{\rm free}} = 0.9465389(12) , \tag{18.13}$$
+$$
+\frac{C_T^{\rm Ising}}{C_T^{\rm free}} = 0.9465389(12) , \tag{18.13}
+$$
 
 ### 18.5.2 数值结果（必背）[1, Table II；7]
 
@@ -121,7 +147,9 @@ $$\frac{C_T^{\rm Ising}}{C_T^{\rm free}} = 0.9465389(12) , \tag{18.13}$$
 
 由标度关系得到临界指数 [1, §V.A]：
 
-$$\eta = 2\Delta_\sigma - 1 \approx 0.03630 , \qquad \nu = \frac{1}{3-\Delta_\epsilon} \approx 0.62997 . \tag{18.14}$$
+$$
+\eta = 2\Delta_\sigma - 1 \approx 0.03630 , \qquad \nu = \frac{1}{3-\Delta_\epsilon} \approx 0.62997 . \tag{18.14}
+$$
 
 （对比第 7 章 2D Ising：$\eta = 1/4$、$\nu = 1$——两套精确指数。）
 

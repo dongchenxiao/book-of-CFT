@@ -8,7 +8,9 @@
 
 经典场论中能动张量定义为作用量对度规的变分 [1, (4.4)；4, (2.67)]：
 
-$$T_{\alpha\beta} = -\frac{4\pi}{\sqrt g}\frac{\delta S}{\delta g^{\alpha\beta}} \tag{3.1}$$
+$$
+T_{\alpha\beta} = -\frac{4\pi}{\sqrt g}\frac{\delta S}{\delta g^{\alpha\beta}} \tag{3.1}
+$$
 
 （Tong 采用此归一化含 4π [1, §4.1.1]；Di Francesco 等用 Belinfante 定义 [3, §4.2.2]；Qualls 用 $T^{\mu\nu} = -2\delta S/\delta g_{\mu\nu}$ [4, (2.67)]。归一化差异不影响物理，但在数值对照时须留意。）
 
@@ -20,7 +22,9 @@ $$T_{\alpha\beta} = -\frac{4\pi}{\sqrt g}\frac{\delta S}{\delta g^{\alpha\beta}}
 
 2D 中：守恒律 $\partial^\alpha T_{\alpha\beta} = 0$ + 无迹性 ⇒ 在复坐标下 [1, §4.1.1；4, (3.29)–(3.33)]
 
-$$T_{z\bar z} = T_{\bar z z} = 0 , \qquad \partial_{\bar z} T_{zz} = 0 , \qquad \partial_z T_{\bar z\bar z} = 0 . \tag{3.2}$$
+$$
+T_{z\bar z} = T_{\bar z z} = 0 , \qquad \partial_{\bar z} T_{zz} = 0 , \qquad \partial_z T_{\bar z\bar z} = 0 . \tag{3.2}
+$$
 
 即 $T_{zz} = T(z)$ 全纯、$T_{\bar z\bar z} = \bar T(\bar z)$ 反全纯 [3, §5.2]。
 
@@ -28,7 +32,9 @@ $$T_{z\bar z} = T_{\bar z z} = 0 , \qquad \partial_{\bar z} T_{zz} = 0 , \qquad 
 
 对任意全纯无穷小变换 $\delta z = \epsilon(z)$，Noether 流为 [1, (4.7)–(4.8)]
 
-$$J(z) = T(z)\,\epsilon(z) , \tag{3.3}$$
+$$
+J(z) = T(z)\,\epsilon(z) , \tag{3.3}
+$$
 
 守恒荷 $Q_\epsilon = \oint \frac{dz}{2\pi i}\, \epsilon(z)\,T(z)$。于是**所有共形变换的生成元都由 T 的围道积分给出** [1, §4.1.2]。
 
@@ -40,7 +46,9 @@ Laurent 模 $L_n = \oint \frac{dz}{2\pi i} z^{n+1} T(z)$ 对应 $\epsilon = z^{n
 
 【定义】两个算符靠近时的行为（在时序关联函数内部的意义下）[1, (4.10)；5, §1.2]：
 
-$$O_1(z,\bar z)\,O_2(w,\bar w) = \sum_k C_k(z-w,\bar z-\bar w)\,O_k(w,\bar w) , \tag{3.4}$$
+$$
+O_1(z,\bar z)\,O_2(w,\bar w) = \sum_k C_k(z-w,\bar z-\bar w)\,O_k(w,\bar w) , \tag{3.4}
+$$
 
 系数 $C_k$ 可为奇异（$(z-w)^{-p}$ 型），奇异项携带全部"接触"信息（对易关系、变换律）。CFT 中的关键事实：**OPE 是精确的、收敛的**（收敛半径 = 到最近其他插入算符的距离），不是渐近展开——这是 bootstrap 方法（第 18 章）成立的基础 [1, §4.2.1；7, §III.D；8, §8.1]。
 
@@ -52,7 +60,9 @@ $$O_1(z,\bar z)\,O_2(w,\bar w) = \sum_k C_k(z-w,\bar z-\bar w)\,O_k(w,\bar w) , 
 
 对全纯算符：
 
-$$A(z)\,B(w) = \sum_n \frac{\{AB\}_n(w)}{(z-w)^n} , \tag{3.5}$$
+$$
+A(z)\,B(w) = \sum_n \frac{\{AB\}_n(w)}{(z-w)^n} , \tag{3.5}
+$$
 
 其中 $\{AB\}_n(w)$ 是 w 处的（正则）算符。只写奇异项（$n \geq 1$）+ "$\cdots$" 是常见简写——**奇异项已经包含全部信息**（对易关系、Ward 恒等式）[1, §4.2.1]。
 
@@ -62,9 +72,13 @@ $$A(z)\,B(w) = \sum_n \frac{\{AB\}_n(w)}{(z-w)^n} , \tag{3.5}$$
 
 【定义】初级场 $\phi$（权重 $(h,\bar h)$）与 T 的 OPE 具有如下形式 [1, (4.16)；4, (3.42)]：
 
-$$T(z)\,\phi(w,\bar w) = \frac{h\,\phi(w,\bar w)}{(z-w)^2} + \frac{\partial_w \phi(w,\bar w)}{z-w} + \text{正则} , \tag{3.6}$$
+$$
+T(z)\,\phi(w,\bar w) = \frac{h\,\phi(w,\bar w)}{(z-w)^2} + \frac{\partial_w \phi(w,\bar w)}{z-w} + \text{正则} , \tag{3.6}
+$$
 
-$$\bar T(\bar z)\,\phi(w,\bar w) = \frac{\bar h\,\phi(w,\bar w)}{(\bar z-\bar w)^2} + \frac{\partial_{\bar w}\phi(w,\bar w)}{\bar z-\bar w} + \text{正则} . \tag{3.7}$$
+$$
+\bar T(\bar z)\,\phi(w,\bar w) = \frac{\bar h\,\phi(w,\bar w)}{(\bar z-\bar w)^2} + \frac{\partial_{\bar w}\phi(w,\bar w)}{\bar z-\bar w} + \text{正则} . \tag{3.7}
+$$
 
 **关键点是 (3.6) 中不允许 $(z-w)^{-3}$ 及更高阶奇异项**——那是"非初级"（如 T 自身，见 4.1）的标志 [1, §4.2.3]。
 
@@ -72,7 +86,9 @@ $$\bar T(\bar z)\,\phi(w,\bar w) = \frac{\bar h\,\phi(w,\bar w)}{(\bar z-\bar w)
 
 从 (3.6) 用 Ward 恒等式积分（下一节）可推出有限共形变换下的变换律 [1, (4.18)；4, (3.24)]：
 
-$$\phi'(z',\bar z') = \left(\frac{dz'}{dz}\right)^{-h}\left(\frac{d\bar z'}{d\bar z}\right)^{-\bar h}\phi(z,\bar z) . \tag{3.8}$$
+$$
+\phi'(z',\bar z') = \left(\frac{dz'}{dz}\right)^{-h}\left(\frac{d\bar z'}{d\bar z}\right)^{-\bar h}\phi(z,\bar z) . \tag{3.8}
+$$
 
 对 $\epsilon = a + bz + cz^2$（整体共形变换）这回到 2.4.2 的准初级场变换 [4, L3.4]。
 
@@ -88,7 +104,9 @@ $$\phi'(z',\bar z') = \left(\frac{dz'}{dz}\right)^{-h}\left(\frac{d\bar z'}{d\ba
 
 路径积分中，对场做变换 $\phi \to \phi + \delta_\epsilon \phi$（保留积分测度不变），可得 [1, §4.2.2；2, §3.1]：
 
-$$\langle \delta O\rangle = \oint \frac{dz}{2\pi i}\,\epsilon(z)\,\langle T(z)\,O\rangle , \tag{3.9}$$
+$$
+\langle \delta O\rangle = \oint \frac{dz}{2\pi i}\,\epsilon(z)\,\langle T(z)\,O\rangle , \tag{3.9}
+$$
 
 其中 $O$ 是任意算符乘积，围道环绕全部插入点。
 
@@ -96,15 +114,21 @@ $$\langle \delta O\rangle = \oint \frac{dz}{2\pi i}\,\epsilon(z)\,\langle T(z)\,
 
 把围道变形到紧贴各插入点，用 OPE (3.6) [1, §4.2.2]：
 
-$$\langle \delta_\epsilon \phi(w,\bar w)\cdots\rangle = -\,\text{Res}_{z\to w}\left[\epsilon(z)\,\langle T(z)\phi(w)\cdots\rangle\right] . \tag{3.10}$$
+$$
+\langle \delta_\epsilon \phi(w,\bar w)\cdots\rangle = -\,\text{Res}_{z\to w}\left[\epsilon(z)\,\langle T(z)\phi(w)\cdots\rangle\right] . \tag{3.10}
+$$
 
 代入 (3.6) 得（单个插入点情形）：
 
-$$\delta_\epsilon\phi(w) = h\,\epsilon'(w)\,\phi(w) + \epsilon(w)\,\partial_w\phi(w) . \tag{3.11}$$
+$$
+\delta_\epsilon\phi(w) = h\,\epsilon'(w)\,\phi(w) + \epsilon(w)\,\partial_w\phi(w) . \tag{3.11}
+$$
 
 【定理】（共形 Ward 恒等式——**OPE ⟺ 变换律**）[1, (4.12)；2, §3.1；3, §5.2]：
 
-$$\boxed{\;\delta_\epsilon \phi(w) = h\,\epsilon'(w)\,\phi(w) + \epsilon(w)\,\partial\phi(w)\;} \tag{3.12}$$
+$$
+\boxed{\;\delta_\epsilon \phi(w) = h\,\epsilon'(w)\,\phi(w) + \epsilon(w)\,\partial\phi(w)\;} \tag{3.12}
+$$
 
 即：**T·φ 的 OPE 的奇异项 ⟺ φ 的共形变换律**。
 
@@ -112,7 +136,9 @@ $$\boxed{\;\delta_\epsilon \phi(w) = h\,\epsilon'(w)\,\phi(w) + \epsilon(w)\,\pa
 
 对任意关联函数 $\langle \phi_1(z_1)\cdots\phi_N(z_N)\rangle$，T 的插入被"分解"到各点 [1, §4.2.2；4, (3.73)]：
 
-$$\langle T(z)\,\phi_1(z_1)\cdots\rangle = \sum_i \left[\frac{h_i}{(z-z_i)^2} + \frac{1}{z-z_i}\frac{\partial}{\partial z_i}\right]\langle \phi_1\cdots\rangle . \tag{3.13}$$
+$$
+\langle T(z)\,\phi_1(z_1)\cdots\rangle = \sum_i \left[\frac{h_i}{(z-z_i)^2} + \frac{1}{z-z_i}\frac{\partial}{\partial z_i}\right]\langle \phi_1\cdots\rangle . \tag{3.13}
+$$
 
 要求 $\epsilon(z)$ 解析部分无贡献（即整体共形变换下关联函数不变）给出对 $sl(2)$ 子代数的 Ward 恒等式——可重导出 2.4.2 的两/三点函数形式 [4, (3.64)–(3.68)]。
 
@@ -122,19 +148,27 @@ $$\langle T(z)\,\phi_1(z_1)\cdots\rangle = \sum_i \left[\frac{h_i}{(z-z_i)^2} + 
 
 ### 3.5.1 传播子
 
-$$\langle X(z,\bar z)X(w,\bar w)\rangle = -\frac{\alpha'}{2}\,\ln|z-w|^2 . \tag{3.14}$$
+$$
+\langle X(z,\bar z)X(w,\bar w)\rangle = -\frac{\alpha'}{2}\,\ln|z-w|^2 . \tag{3.14}
+$$
 
 [1, (4.22)]。**对数 ⟹ X 不是好的局域算符**（UV 与 IR 都病态），主角是导数场 [1, §4.3.1]：
 
-$$\partial X(z)\,\partial X(w) \sim -\frac{\alpha'/2}{(z-w)^2} . \tag{3.15}$$
+$$
+\partial X(z)\,\partial X(w) \sim -\frac{\alpha'/2}{(z-w)^2} . \tag{3.15}
+$$
 
 ### 3.5.2 能动张量与中心荷
 
-$$T(z) = -\frac{1}{\alpha'} :\partial X\,\partial X:(z) . \tag{3.16}$$
+$$
+T(z) = -\frac{1}{\alpha'} :\partial X\,\partial X:(z) . \tag{3.16}
+$$
 
 其自 OPE（第 4 章详细推）[1, (4.28)]：
 
-$$T(z)T(w) \sim \frac{c/2}{(z-w)^4} + \frac{2T(w)}{(z-w)^2} + \frac{\partial T(w)}{z-w} , \quad c = 1 . \tag{3.17}$$
+$$
+T(z)T(w) \sim \frac{c/2}{(z-w)^4} + \frac{2T(w)}{(z-w)^2} + \frac{\partial T(w)}{z-w} , \quad c = 1 . \tag{3.17}
+$$
 
 单个自由标量：**$c = 1$**（$D$ 个自由标量 $c = D$）[1, §4.3.3；4, (4.22)–(4.24)]。
 
